@@ -182,6 +182,7 @@ def annex_concepts(data, corpus, stds, annex):
     src = next(s for s in json.load(open(os.path.join(data, "sources.json")))["sources"] if s["annex"] == annex)
     subject = re.sub(r"\(.*\)", "", SUBJECT[annex])
     out = []
+    seq_codes = [c for c, s in stds.items() if s.get("sourceSeq") == src["seq"]]
     for block, codes in blocks(lines(os.path.join(corpus, "hwp", f"{src['seq']}.hwp")), stds):
         courses = list(dict.fromkeys(stds[c]["course"] for c in codes))
         tabs = content_tables(block)
@@ -198,7 +199,13 @@ def annex_concepts(data, corpus, stds, annex):
                 elif vals[0] in ABBR:  # 통합교과 표는 첫 과목(바른 생활) 블록에만 있다 — 기준은 그 과목 전체에서
                     targets = [("초1~2", v, [c for c in stds if c.startswith("2" + ABBR[v])]) for v in vals]
                 else:  # 초·중은 학년군만 — 사회 「지리 영역」, 실과 「초등학교 실과」 같은 과목 칸은 보지 않는다
-                    targets = [(g, None, [c for c in codes if stds[c]["grade"] == g]) for g in vals]
+                    targets = []
+                    for g in vals:
+                        pool = [c for c in codes if stds[c]["grade"] == g]
+                        # 범주 이름과 같은 단원이 이 블록 밖에만 있으면 그 단원 기준 안에서 — 사회 표 「한국사」 행 중1~3 칸은 중학교 「역사」 단원(9역)인데
+                        # 블록 기준은 사회(9사(지리)·9사(일사))뿐이라 낱말이 지리·일사 문장에 오매칭됐다(고조선과 여러 나라의 형성 → 9사(지리) 19개)
+                        home = [c for c in seq_codes if strand and stds[c]["grade"] == g and nm(stds[c].get("unit")) == nm(strand)]
+                        targets.append((g, None, home if home and not set(home) & set(pool) else pool))
                 for g, crs, pool in targets:
                     if any((x["course"], x["grade"], x["name"]) == (crs, g, name) for x in out):
                         continue
@@ -222,6 +229,14 @@ def annex_concepts(data, corpus, stds, annex):
                         c["standards"], c["standardsBy"] = [s for s, v in sc.items() if top and v == top], "범주" if top else "없음"
                         if not top and by_area and pool and len(pool) < len([x for x in codes if stds[x]["grade"] == c["grade"]]):  # 영역 안으로 좁혀진 경우만 — 그 학년 영역 기준 전체
                             c["standards"], c["standardsBy"] = pool, "영역"
+            homed = collections.defaultdict(list)  # 블록 밖 단원으로 찾은 칸 — 단원명 낱말이 모든 기준에 같아 동점(고려의 성립 → 9역10-01~04)이거나 0 점(민주주의의 발전)이 난다
+            for c, pool in tab:
+                if pool and not set(pool) & set(codes) and all(nm(stds[s].get("unit")) == nm(c["strand"]) for s in pool):
+                    homed[(c["strand"], c["grade"])].append((c, sorted(pool)))
+            for xs in homed.values():  # 칸 안 요소 수 = 그 단원 기준 수면 순서대로 하나씩(칸 안 순서가 기준 순서를 따른다)
+                if len(xs) == len(xs[0][1]):
+                    for (c, pool), s in zip(xs, xs[0][1]):
+                        c["standards"], c["standardsBy"] = [s], "순서"
     return out
 
 def main(data, corpus):
