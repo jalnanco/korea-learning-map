@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = [path.join(here, "data"), path.join(here, "..", "data", "kr")].find((d) => fs.existsSync(path.join(d, "standards.json")));
-const read = (f) => JSON.parse(fs.readFileSync(path.join(dataDir, f), "utf8"));
+export const read = (f) => JSON.parse(fs.readFileSync(path.join(dataDir, f), "utf8"));
 
 const sources = Object.fromEntries(read("sources.json").sources.map((s) => [s.seq, s]));
 export const standards = read("standards.json").standards.map((s) => ({ ...s, subject: sources[s.sourceSeq].title }));

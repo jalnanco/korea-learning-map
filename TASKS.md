@@ -83,3 +83,13 @@
     - 작업물·원본 백업 _auto/work/taxonomy-quiz-lab/(apply_merge.py · backup/20261129-224140/)
   - [x] (11-29 사용자 「[일괄회수 batch-20261129-230602] 원안 승인」) 커밋·push — 표 단위 순서 재매칭 · doubt 재판정 · 쌍둥이 25쌍 병합(MCP v0.4 는 따로)
   - [ ] 남은 doubt 84(사회 학년 거리 먼 것) · 남은 사회 미연결 · 예술 계열 0/391 등
+
+## v0.4 진단 점수 → 최단 보강 경로 (2026-11-29 사용자 「로컬 Node MCP 이식 승인 (커밋·push는 별도)」)
+- [x] 엔진 `mcp/engine.cjs` — 파이썬 프로토타입(_auto/work/taxonomy-mcp-v04/engine.py)과 같은 규칙의 JS 포팅을 그대로(프로토타입 `app/engine.js` 와 바이트 동일). 읽을 때 순환 검사(CycleError), 단원 점수는 「본 단원」 개념에만, 기준(기본 70) 이상에서 끊고 약점에서 선수 쪽으로, 미진단 선수는 `check_depth` 겹까지 「확인」
+- [x] 도구 층 `mcp/learning.js` + `index.js` 등록 4개 — `learning_path`(기본 간략 응답, `detail=true` 면 셀프 체크·간선까지) · `diagnose_scores` · `find_unit` · `graph_info`. v0.3 도구 6개는 그대로, 그래프는 v0.4 도구를 처음 부를 때 만든다
+- [x] `node test-learning.js`(npm test 에 포함) — 합성 그래프 규칙·경계 · 「최단」 = 지식 상태 공간 전수 탐색과 대조(무작위 DAG 75개) · 실제 데이터 불변식(단원 824개 하나씩) · stdio 왕복(도구 10개 · 오류 응답 뒤에도 생존) — 검사 1,203 PASS · 일부러 망가뜨린 8종 모두 FAIL 확인
+- [x] 파이썬 프로토타입 서버와 응답 대조 — 같은 호출 164개(learning_path 67 · diagnose_scores 62 · find_unit 26 · graph_info 1 · 오류 8)에 응답이 통째로 같음(_auto/work/taxonomy-mcp-v04/tests/test_node_port.py)
+- [x] package.json 0.4.0 · `files` 에 learning.js·engine.cjs · 데이터 내장 배치(data/ 9개)에서도 npm test PASS
+- [x] (11-30 사용자 승인 「MCP v0.4 이식분만 커밋·push」) 커밋·push
+- [ ] npm 0.4.0 publish(사용자 터미널 — 2FA)
+- [ ] 본 단원이 어긋난 개념(「일과 에너지」 → 「동물과 에너지」 등)은 concepts.json 쪽에서 고칠 것 — 단원 점수가 그 개념에 닿지 않는다

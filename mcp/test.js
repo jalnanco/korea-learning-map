@@ -69,7 +69,7 @@ send({ id: 2, method: "tools/list" });
 send({ id: 3, method: "tools/call", params: { name: "search_topic", arguments: { q: "금융", grade: "고2~3", limit: 3 } } });
 const [, list, call] = await replies;
 p.kill();
-assert.deepEqual(list.result.tools.map((t) => t.name).sort(), ["common_sense", "concept_path", "get_topic", "prerequisites", "relearn_path", "search_topic"]);
+assert.deepEqual(list.result.tools.map((t) => t.name).sort(), ["common_sense", "concept_path", "diagnose_scores", "find_unit", "get_topic", "graph_info", "learning_path", "prerequisites", "relearn_path", "search_topic"]);
 const found = JSON.parse(call.result.content[0].text);
 assert.ok(found.total > 0, "고교 금융 성취기준");
 console.log("PASS", { 광합성: r.total, 광합성_경로: ph.steps.length, 힘의작용_선수: pr.prerequisite.length, 금융_고2_3: found.total, 분수나눗셈_개념경로: fr.steps.length, 옴의법칙_개념경로: ohm.steps.length, 첫결과: found.items[0].id + " " + found.items[0].text.slice(0, 40) });

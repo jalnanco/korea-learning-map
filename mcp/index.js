@@ -4,8 +4,10 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
 import { search, get, GRADES, standards, prerequisites, relearnPath, commonSense, conceptPath, conceptSubjects, conceptCount } from "./search.js";
+import { BASES, findUnit, diagnoseScores, learningPath, graphInfo } from "./learning.js";
 
-const server = new McpServer({ name: "korea-learning-map", version: "0.3.0" });
+const VERSION = "0.4.0";
+const server = new McpServer({ name: "korea-learning-map", version: VERSION });
 const json = (v) => ({ content: [{ type: "text", text: JSON.stringify(v, null, 1) }] });
 
 server.registerTool(
@@ -74,6 +76,57 @@ server.registerTool(
     inputSchema: { grade: z.enum(GRADES).optional().describe("학년군으로 좁히기"), subject: z.string().optional().describe("교과·과목 이름 일부. 예: '과학', '통합사회'") },
   },
   async ({ grade, subject }) => json(commonSense({ grade, subject })),
+);
+
+// ── v0.4 진단 점수 → 최단 보강 학습 경로(learning.js) — 잘못된 점수·옵션은 엔진이 던진 문장 그대로 isError 로 돌아간다 ──
+const scores = z.record(z.string(), z.number()).describe("{키: 점수 0~100}. 키 = 단원 id('중1~3|과학|전기와 자기') · 단원 이름(하나뿐일 때) · 성취기준 코드('9과14-02') · 개념 id·이름");
+const threshold = z.number().gt(0).max(100).optional().describe("통과 기준(기본 70) — 이 점수 이상이면 아는 것으로 본다");
+
+server.registerTool(
+  "find_unit",
+  {
+    description: "단원·개념 id 를 낱말로 찾는다. learning_path·diagnose_scores 의 scores 키로 쓸 id 를 얻을 때 쓴다(성취기준 문장을 찾는 것은 search_topic).",
+    inputSchema: {
+      q: z.string().describe("찾을 낱말(공백으로 여러 개 = 모두 포함). 예: '전기 자기'"),
+      grade: z.enum(GRADES).optional().describe("학년군으로 좁히기"),
+      subject: z.string().optional().describe("교과·과목 이름 일부. 예: '과학', '통합사회'"),
+      limit: z.number().int().min(1).max(50).optional().describe("단원·개념 각각 최대 개수(기본 10)"),
+    },
+  },
+  async ({ q, grade, subject, limit }) => json(findUnit(q, { grade, subject, limit })),
+);
+
+server.registerTool(
+  "diagnose_scores",
+  {
+    description: "진단 점수를 개념 단위로 풀어 본다 — 어느 개념이 기준 미만(약점)이고 어느 키를 못 찾았는지. learning_path 를 부르기 전에 점수가 어디에 걸리는지 볼 때 쓴다.",
+    inputSchema: { scores, threshold },
+  },
+  async ({ scores, threshold }) => json(diagnoseScores(scores, threshold)),
+);
+
+server.registerTool(
+  "learning_path",
+  {
+    description: "취약 단원 점수를 넣으면 최단 보강 학습 경로를 돌려준다 — 기준 이상인 개념에서 끊고, 약점에서 선수 쪽으로 거슬러 올라가 꼭 필요한 개념만 선수 먼저 순서로. 「이 학생은 어디부터 다시 해야 해?」에 쓴다. 단원 id 를 모르면 find_unit 으로 먼저 찾는다. 개념 하나의 선수만 볼 때는 concept_path.",
+    inputSchema: {
+      scores,
+      target: z.array(z.string()).optional().describe("목표 단원·개념(없으면 기준 미만 전부)"),
+      threshold,
+      check_depth: z.number().int().min(0).max(8).optional().describe("진단하지 않은 선수를 몇 겹까지 「확인」으로 넣을지(기본 1, 0 = 진단한 약점만)"),
+      bases: z.array(z.enum(BASES)).min(1).optional().describe("따라갈 간선 근거(기본 전부 — ['원문'] 이면 고시문이 밝힌 연결만)"),
+      known: z.array(z.string()).optional().describe("셀프 체크에서 「안다」고 답한 개념·단원 — 거기서 끊는다"),
+      max_steps: z.number().int().min(1).max(200).optional().describe("돌려줄 걸음 수(기본 40) — 넘치면 truncated 에 남은 수"),
+      detail: z.boolean().optional().describe("true 면 걸음마다 셀프 체크 물음·본 단원과 간선 목록까지(응답이 3배쯤 길다)"),
+    },
+  },
+  async ({ scores, detail, ...opt }) => { const p = learningPath(scores, { detail, ...opt }); return detail ? json(p) : { content: [{ type: "text", text: JSON.stringify(p) }] }; },
+);
+
+server.registerTool(
+  "graph_info",
+  { description: "개념 선수 그래프의 크기와 건강 상태 — 개념·간선 수(근거별), 순환 없음, 가장 긴 선수 사슬, 버린 간선 수.", inputSchema: {} },
+  async () => json({ ...graphInfo(), version: VERSION }),
 );
 
 await server.connect(new StdioServerTransport());

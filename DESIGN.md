@@ -67,6 +67,7 @@ MCP 도구(✅ = 0.3.0 구현, 나머지 초안):
 - ✅ `prerequisites(ref)` — 단원·과목 단위 선수·후속·관련(고시문 원문 연계만)
 - ✅ `relearn_path(ref, depth)` — 단원 단위 경로(v0.5)
 - ✅ `concept_path(ref, depth, proposals, known, subject)` — 전 교과 개념 단위 경로 · 간선마다 basis 원문/제안/구조/단원 · 개념마다 `selfCheck`(성취기준 문장 → 물음) · `known` 에서 멈춤
+- ✅ (0.4.0) `learning_path(scores, target?, threshold?, check_depth?, bases?, known?, max_steps?, detail?)` — 진단 점수(단원·성취기준·개념별 0~100) → 최단 보강 경로: 기준 이상에서 끊고 약점에서 선수 쪽으로, 선수 먼저 순서 · `diagnose_scores` · `find_unit` · `graph_info`(순환 검사)
 - ✅ `common_sense(grade?, subject?)` — 필수 공통 단원 + 범교과 주제 10개 · 「핵심 상식」 tier 는 v1
 - `compare(topicId)` — 한국·프랑스·일본 나이와 순서
 
