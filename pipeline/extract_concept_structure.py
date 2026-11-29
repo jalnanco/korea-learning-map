@@ -22,7 +22,7 @@ def candidates(data):
             cands[(a["id"], b["id"])] = {"from": a["id"], "to": b["id"], "relation": "prerequisite", "basis": basis, "reason": reason, "score": round(score, 2)}
     rows = collections.defaultdict(list)
     for c in C:
-        if not c["course"] and c["standardsBy"] != "제목":
+        if (not c["course"] or c.get("mergedFrom")) and c["standardsBy"] != "제목":  # 쌍둥이를 합친 역사 노드는 사회 표 「한국사」 행 자리도 맡는다
             rows[(c["subject"], c["area"], c["strand"])].append(c)
     for (subj, area, strand), cs in rows.items():
         gs = sorted({RANK[c["grade"]] for c in cs})

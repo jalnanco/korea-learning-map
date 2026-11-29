@@ -237,6 +237,18 @@ def annex_concepts(data, corpus, stds, annex):
                 if len(xs) == len(xs[0][1]):
                     for (c, pool), s in zip(xs, xs[0][1]):
                         c["standards"], c["standardsBy"] = [s], "순서"
+            # 블록 안이어도 표 전체가 「범주 = 단원 · 칸 요소 수 = 그 단원 기준 수」이고, 낱말이 단원 안 기준 하나로 정한 요소의 90 % 이상이 칸 순서와 같으면
+            # 그 표는 칸 순서가 기준 순서를 따른다고 보고 순서대로 하나씩 — 역사 과목 표(29/30 일치)에서 낱말 동점(고려의 성립 → 9역10-01~04)·
+            # 오매칭(민주주의의 발전 → 9역07-02)이 났다. 통합사회 2(0/3)·정치(4/8)처럼 칸 순서가 기준 순서와 다른 표는 낱말 그대로 둔다
+            cells = collections.defaultdict(list)
+            for c, pool in tab:
+                if c["standardsBy"] != "순서":
+                    cells[(c["strand"], c["grade"], c["course"])].append((c, sorted(s for s in pool if c["strand"] and nm(stds[s].get("unit")) == nm(c["strand"]))))
+            pairs = [(c, s) for xs in cells.values() for (c, _), s in zip(xs, xs[0][1])]
+            uni = [(c, s) for c, s in pairs if len(c["standards"]) == 1 and stds[c["standards"][0]].get("unit") == stds[s].get("unit")]
+            if cells and all(len(xs) == len(xs[0][1]) for xs in cells.values()) and len(uni) >= 5 and sum(c["standards"] == [s] for c, s in uni) >= 0.9 * len(uni):
+                for c, s in pairs:
+                    c["standards"], c["standardsBy"] = [s], "순서"
     return out
 
 def main(data, corpus):
@@ -289,6 +301,20 @@ def main(data, corpus):
             got = [c for c in got if c["course"] and not c["course"].startswith("공통수학")]
         print(f"{SUBJECT[annex]} 개념 {len(got)} · 기준 못 정함 {[c['name'] for c in got if not c['standards']][:8]}")
         concepts += got
+    # 쌍둥이 합치기 — 사회 표 「한국사」 행 중1~3 칸(`사회|중1~3|<이름>`)은 역사 과목 표 개념(`사회|중1~3|역사|<이름>`)과 이름·학년·기준이 같은 한 개념이다.
+    # 역사 노드만 남기고, 비어 있는 area 를 사회 표 쪽(한국사·역사 일반)으로 채우고 `mergedFrom` 에 옛 id 를 남긴다(2026-11-29 사용자 「쌍둥이 25쌍 로컬 병합 승인」)
+    by_id = {c["id"]: c for c in concepts}
+    twins = {}
+    for c in concepts:
+        h = by_id.get(f"사회|중1~3|역사|{c['name']}")
+        if c["subject"] == "사회" and c["grade"] == "중1~3" and not c["course"] and h and (h["grade"], h["standards"]) == (c["grade"], c["standards"]):
+            twins[c["id"]] = h
+    for s, h in twins.items():
+        if not h.get("area"):
+            h["area"] = by_id[s]["area"]
+        h.setdefault("mergedFrom", []).append(s)
+    concepts = [c for c in concepts if c["id"] not in twins]
+    print(f"쌍둥이 합침 {len(twins)}")
     subjects = list(dict.fromkeys(c["subject"] for c in concepts))
     json.dump({"version": "v2", "subjects": subjects, "source": "교육부 고시 제2022-33호 [별책 5~22] 교과별 내용 체계 지식⋅이해", "count": len(concepts), "concepts": concepts},
               open(os.path.join(data, "concepts.json"), "w"), ensure_ascii=False, indent=1)

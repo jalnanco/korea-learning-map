@@ -1,6 +1,6 @@
 {
  "version": "v1",
- "rule": "원문이 밝히지 않은 직접 선수관계 제안 — Claude Opus 작성 → Gemini Flash 반박 심사(review) → Opus 판정(decision). 원문 근거가 아니다 · v2.1 사회(경제·금융)·정보·고2~3 수학분은 Opus 자기 반박 · v2.2 사회 나머지는 Opus 판정 → Sonnet 반박(review.model 참고) · v2.3 사회 한국사 9역 재매칭 25개도 같은 방식",
+ "rule": "원문이 밝히지 않은 직접 선수관계 제안 — Claude Opus 작성 → Gemini Flash 반박 심사(review) → Opus 판정(decision). 원문 근거가 아니다 · v2.1 사회(경제·금융)·정보·고2~3 수학분은 Opus 자기 반박 · v2.2 사회 나머지는 Opus 판정 → Sonnet 반박(review.model 참고) · v2.3 사회 한국사 9역 재매칭 25개도 같은 방식 · v2.4(11-29) 역사·한국사 등 표 단위 순서 재매칭 뒤 근거가 바뀐 제안 재판정·doubt 62 재판정(Opus 승격 → Sonnet ok 만)",
  "proposals": [
   {
    "from": "수학|초1~2|두 자리 수 범위의 덧셈과 뺄셈",
@@ -12687,7 +12687,15 @@
     "verdict": "ok",
     "why": "같은 지역·종교의 심화"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고2~3|세계사|서아시아, 지중해, 유럽 세계의 문화와 종교",
+     "to": "사회|중1~3|고대 서아시아⋅지중해 세계의 형성",
+     "basis": "제안",
+     "reason": "서아시아·지중해 종교·문화를 더 깊이 다룸"
+    }
+   ]
   },
   {
    "from": "사회|고2~3|세계사|동아시아, 인도 세계의 문화와 종교⋅사상",
@@ -12711,7 +12719,15 @@
     "verdict": "ok",
     "why": "같은 세계 형성의 심화"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고2~3|세계사|동아시아, 인도 세계의 문화와 종교⋅사상",
+     "to": "사회|중1~3|고대 동아시아⋅인도 세계의 형성",
+     "basis": "제안",
+     "reason": "중국·인도 종교·사상 성립이 문화 교류의 바탕"
+    }
+   ]
   },
   {
    "from": "사회|고1|한국사 2|제국주의 질서와 일제의 식민 통치 정책",
@@ -12807,7 +12823,15 @@
     "verdict": "ok",
     "why": "조선 후기 변화의 하위 내용"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|조선 후기의 새로운 흐름",
+     "to": "사회|중1~3|조선 후기 문화의 변화",
+     "basis": "제안",
+     "reason": "조선 후기 문화 변화를 새 흐름으로 넓힘"
+    }
+   ]
   },
   {
    "from": "사회|고2~3|세계사|국민 국가 건설 운동",
@@ -12869,8 +12893,8 @@
      "quote": "유럽 세계의 형성과 문화적 특징을 종교의 확산과 관련지어 분석한다"
     },
     "to": {
-     "standard": "9역02-02",
-     "quote": "서아시아⋅지중해 세계에서 등장한 여러 정치체를 비교하고"
+     "standard": "9역03-03",
+     "quote": "크리스트교 세계의 정치와 종교의 상관성을 이해하고"
     }
    },
    "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
@@ -12879,7 +12903,13 @@
     "verdict": "ok",
     "why": "지역·종교 내용이 이어짐"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "recheck": {
+    "date": "2026-11-29",
+    "why": "개념 기준 재매칭(순서 규칙) 뒤 새 기준 원문으로 다시 판정 — Opus 채택 · Sonnet ok",
+    "opus": "크리스트교·이슬람 세계 이해가 지역 문화·종교 분석의 바탕",
+    "sonnet": "두 종교 세계 이해가 직접 바탕"
+   }
   },
   {
    "from": "사회|고1|한국사 2|경제 구조의 변화와 경제생활",
@@ -12975,7 +13005,15 @@
     "verdict": "ok",
     "why": "문명 형성의 직접 심화"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고2~3|세계사|현생 인류와 문명의 형성",
+     "to": "사회|중1~3|선사 문화와 문명의 특징",
+     "basis": "제안",
+     "reason": "선사·문명 형성을 생태환경과 함께 다시 다룸"
+    }
+   ]
   },
   {
    "from": "사회|고1|한국사 1|근대 국가 수립을 위한 노력",
@@ -12999,7 +13037,15 @@
     "verdict": "ok",
     "why": "같은 주제의 직접 심화"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|근대 국가 수립을 위한 노력",
+     "to": "사회|중1~3|근대 국가 수립을 위한 노력",
+     "basis": "제안",
+     "reason": "개항 뒤 근대 국가 수립 노력을 더 깊이 다룸"
+    }
+   ]
   },
   {
    "from": "사회|중1~3|역사|조선 후기 문화의 변화",
@@ -13047,31 +13093,15 @@
     "verdict": "ok",
     "why": "조선 후기 흐름의 핵심 내용"
    },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고2~3|세계사|동아시아, 인도 세계의 문화와 종교⋅사상",
-   "to": "사회|중1~3|역사|동아시아⋅인도 지역 질서의 변화",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "수·당 시기 동아시아 문화가 문화 상호 작용의 바탕이다",
-   "evidence": {
-    "from": {
-     "standard": "12세사01-02",
-     "quote": "인도 세계의 형성을 문화의 상호 작용과 관련지어 이해한다"
-    },
-    "to": {
-     "standard": "9역03-01",
-     "quote": "동아시아 문화를 탐구한다"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|조선 후기의 새로운 흐름",
+     "to": "사회|중1~3|조선 후기 사회 모순과 대응",
+     "basis": "제안",
+     "reason": "조선 후기 사회 모순이 새 변화를 이해하는 바탕"
     }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "동아시아 문화 형성과 이어짐"
-   },
-   "decision": "채택"
+   ]
   },
   {
    "from": "사회|고2~3|법과 사회|기본권 내용, 제한 요건, 한계",
@@ -13191,7 +13221,15 @@
     "verdict": "ok",
     "why": "종교·사상 교류의 바탕"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고2~3|동아시아 역사 기행|종교와 사상을 중심으로 한 지역 간 교류",
+     "to": "사회|중1~3|고대 동아시아⋅인도 세계의 형성",
+     "basis": "제안",
+     "reason": "고대 종교·사상과 교류가 동아시아 교류의 바탕"
+    }
+   ]
   },
   {
    "from": "사회|고2~3|역사로 탐구하는 현대 세계|전후 평화를 위한 국제적 노력과 좌절",
@@ -13239,7 +13277,15 @@
     "verdict": "ok",
     "why": "고려 교류는 비교의 기초"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|국제 관계와 대외 교류",
+     "to": "사회|중1~3|고려의 문화와 교류",
+     "basis": "제안",
+     "reason": "고려 대외 교류 사례가 시대별 비교의 바탕"
+    }
+   ]
   },
   {
    "from": "사회|중1~3|역사|조선 후기 사회 모순과 대응",
@@ -13650,30 +13696,6 @@
    "decision": "채택"
   },
   {
-   "from": "사회|고2~3|동아시아 역사 기행|동아시아 지역 간 교류의 시작",
-   "to": "사회|중1~3|역사|고대 동아시아⋅인도 세계의 형성",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "종교·사상 성립과 교류가 동아시아 교류 시작의 바탕이다",
-   "evidence": {
-    "from": {
-     "standard": "12동역02-02",
-     "quote": "종교와 사상을 중심으로 동아시아 각 지역 간 교류 양상을 파악한다"
-    },
-    "to": {
-     "standard": "9역02-03",
-     "quote": "중국과 인도의 정치적 변화와 종교⋅사상 성립의 관계를 이해하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "고대 교류가 직접 바탕"
-   },
-   "decision": "채택"
-  },
-  {
    "from": "사회|고2~3|기후변화와 지속가능한 세계|기후변화 대응을 위한 국가 및 지역차원의 생태전환 노력",
    "to": "사회|중1~3|기후변화에 대한 지역별 대응 노력",
    "relation": "prerequisite",
@@ -13753,8 +13775,8 @@
    "reason": "세계 대전·냉전 질서가 전후 현대 세계 이해의 바탕이다",
    "evidence": {
     "from": {
-     "standard": "12역현02-01",
-     "quote": "제2차 세계 대전 이후 인권⋅평화를 위한 국제 사회의 노력과 한계를 파악한다"
+     "standard": "12역현01-01",
+     "quote": "현대 세계를 전후 체제 형성의 역사를 중심으로 파악한다"
     },
     "to": {
      "standard": "9역06-01",
@@ -13767,7 +13789,13 @@
     "verdict": "ok",
     "why": "대전·냉전이 직접 배경"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "recheck": {
+    "date": "2026-11-29",
+    "why": "개념 기준 재매칭(순서 규칙) 뒤 새 기준 원문으로 다시 판정 — Opus 채택 · Sonnet ok",
+    "opus": "세계 대전 이해가 전후 체제 형성의 직접 바탕",
+    "sonnet": "세계 대전은 전후 체제의 직접 전제"
+   }
   },
   {
    "from": "사회|고2~3|기후변화와 지속가능한 세계|국제 및 시민사회의 기후변화 대응 및 협력",
@@ -13938,30 +13966,6 @@
    "decision": "채택"
   },
   {
-   "from": "사회|고2~3|세계사|청, 무굴 제국, 오스만 제국",
-   "to": "사회|중1~3|역사|세계화와 지역 세계의 변화",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "명·청·무굴·오스만 비교를 통치 정책으로 심화",
-   "evidence": {
-    "from": {
-     "standard": "12세사03-01",
-     "quote": "무굴 제국"
-    },
-    "to": {
-     "standard": "9역04-02",
-     "quote": "무굴 제국의 정치⋅사회 변화를 비교한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "같은 제국 학습의 심화"
-   },
-   "decision": "채택"
-  },
-  {
    "from": "사회|고2~3|사회와 문화|문화 변동의 다양한 요인과 양상, 문화의 세계화",
    "to": "사회|고1|통합사회 1|문화 변동",
    "relation": "prerequisite",
@@ -14031,7 +14035,15 @@
     "verdict": "ok",
     "why": "고려 정치 변동의 기초 내용"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|고려의 통치 체제와 정치 변동",
+     "to": "사회|중1~3|원 간섭기 고려 사회의 변동과 개혁",
+     "basis": "제안",
+     "reason": "원 간섭기 변동이 고려 지배 세력 변화의 바탕"
+    }
+   ]
   },
   {
    "from": "사회|고1|한국사 1|고려의 통치 체제와 정치 변동",
@@ -14055,7 +14067,15 @@
     "verdict": "ok",
     "why": "고려 정치사의 직접 심화"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|고려의 통치 체제와 정치 변동",
+     "to": "사회|중1~3|고려의 정치적 변동과 대외 관계",
+     "basis": "제안",
+     "reason": "고려 정치 변동을 통치 체제로 더 깊이 다룸"
+    }
+   ]
   },
   {
    "from": "사회|고2~3|세계시민과 지리|지리 정보와 지리정보기술의 활용",
@@ -14199,7 +14219,15 @@
     "verdict": "ok",
     "why": "조선 성립의 직접 심화"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|조선 사회의 성립과 발전",
+     "to": "사회|중1~3|조선의 성립",
+     "basis": "제안",
+     "reason": "조선 성립과 통치 체제를 정치 운영으로 확장"
+    }
+   ]
   },
   {
    "from": "사회|고2~3|세계사|산업 혁명과 제국주의",
@@ -14401,12 +14429,12 @@
    "reason": "냉전과 제3 세계 형성이 탈냉전 분쟁 이해 바탕",
    "evidence": {
     "from": {
-     "standard": "12역현04-02",
-     "quote": "탈냉전 이후 ‘제3 세계’ 국가의 권위주의 체제 변동에 따른 갈등 양상과 특징을 조사한다"
+     "standard": "12역현04-01",
+     "quote": "국제 분쟁 및 무력 갈등의 원인과 전개 양상을 사례 중심으로 파악한다"
     },
     "to": {
      "standard": "9역07-01",
-     "quote": "냉전의 전개와 제3 세계 등장의 상관관계를 이해하고"
+     "quote": "냉전 이후 국제 질서의 변화를 분석한다"
     }
    },
    "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
@@ -14415,7 +14443,13 @@
     "verdict": "ok",
     "why": "냉전 이해 후 탈냉전 분쟁"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "recheck": {
+    "date": "2026-11-29",
+    "why": "개념 기준 재매칭(순서 규칙) 뒤 새 기준 원문으로 다시 판정 — Opus 채택 · Sonnet ok",
+    "opus": "냉전 이후 질서 변화가 탈냉전 분쟁 이해의 바탕",
+    "sonnet": "냉전 이후 질서가 분쟁 이해의 바탕"
+   }
   },
   {
    "from": "사회|고1|한국사 2|냉전 체제와 대한민국 정부 수립",
@@ -14754,30 +14788,6 @@
    "decision": "채택"
   },
   {
-   "from": "사회|고2~3|역사로 탐구하는 현대 세계|세계 대전 이후의 현대 세계",
-   "to": "사회|중1~3|역사|전쟁 범죄에 맞선 평화 유지 노력",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "세계대전 중 평화 노력이 전후 인권·평화 바탕",
-   "evidence": {
-    "from": {
-     "standard": "12역현02-01",
-     "quote": "제2차 세계 대전 이후 인권⋅평화를 위한 국제 사회의 노력과 한계를 파악한다"
-    },
-    "to": {
-     "standard": "9역06-02",
-     "quote": "인권 회복과 평화 실현을 위한 노력을 조사한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "전쟁 후 평화 노력으로 이어짐"
-   },
-   "decision": "채택"
-  },
-  {
    "from": "사회|고1|한국사 1|고대 국가의 성장",
    "to": "사회|중1~3|역사|삼국과 가야의 성장",
    "relation": "prerequisite",
@@ -14799,7 +14809,15 @@
     "verdict": "ok",
     "why": "삼국 성장의 직접 심화"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|고대 국가의 성장",
+     "to": "사회|중1~3|삼국과 가야의 성장",
+     "basis": "제안",
+     "reason": "삼국·가야 성장을 고대 국가 성장으로 넓힘"
+    }
+   ]
   },
   {
    "from": "사회|고1|한국사 1|국제 관계와 대외 교류",
@@ -14823,7 +14841,15 @@
     "verdict": "ok",
     "why": "고려 대외 관계가 일부 바탕"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|국제 관계와 대외 교류",
+     "to": "사회|중1~3|고려의 정치적 변동과 대외 관계",
+     "basis": "제안",
+     "reason": "고려의 대외 관계가 시대별 대외 교류 비교의 바탕"
+    }
+   ]
   },
   {
    "from": "사회|고1|통합사회 2|평화",
@@ -15423,31 +15449,15 @@
     "verdict": "ok",
     "why": "고려사 학습의 직접 심화"
    },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고2~3|역사로 탐구하는 현대 세계|국제 규범으로 만나는 역사",
-   "to": "사회|중1~3|국제 사회의 분쟁과 시민의 역할",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "국제 분쟁 조사가 분쟁 원인·전개 탐구로 심화",
-   "evidence": {
-    "from": {
-     "standard": "12역현04-01",
-     "quote": "국제 분쟁 및 무력 갈등의 원인과 전개 양상을 사례 중심으로 파악한다"
-    },
-    "to": {
-     "standard": "9사(일사)11-02",
-     "quote": "국제 사회의 다양한 분쟁에 대해 조사하고"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|고려의 통치 체제와 정치 변동",
+     "to": "사회|중1~3|고려의 성립",
+     "basis": "제안",
+     "reason": "고려 성립과 체제 정비가 통치 체제 이해의 바탕"
     }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "분쟁 조사에서 원인 탐구로 심화"
-   },
-   "decision": "채택"
+   ]
   },
   {
    "from": "사회|고1|한국사 2|산업화의 성과와 사회⋅환경 문제",
@@ -15519,7 +15529,39 @@
     "verdict": "ok",
     "why": "개항기 흐름의 직접 선행"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "mergedRejected": [
+    {
+     "from": "사회|고1|한국사 1|사회⋅경제 변화와 문화 변동",
+     "to": "사회|중1~3|역사|근대 국가 수립을 위한 노력",
+     "relation": "prerequisite",
+     "basis": "제안",
+     "reason": "개항 뒤 근대화 노력이 사회·경제 변화의 바탕",
+     "evidence": {
+      "from": {
+       "standard": "10한사1-03-03",
+       "quote": "개항 이후 사회⋅경제 변화를 파악하고"
+      },
+      "to": {
+       "standard": "9역13-01",
+       "quote": "개항 이후 근대 국가를 건설하기 위한 노력을 파악한다"
+      }
+     },
+     "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+     "review": {
+      "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+      "verdict": "doubt",
+      "why": "시기는 같으나 정치와 경제·문화 차이"
+     },
+     "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+     "rejudge": {
+      "date": "2026-11-29",
+      "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+      "verdict": "hold",
+      "why": "같은 시기지만 정치와 사회·문화로 갈림"
+     }
+    }
+   ]
   },
   {
    "from": "사회|고2~3|기후변화와 지속가능한 세계|공존의 세계를 위한 생태시민의 덕목에 대한 이해",
@@ -15557,8 +15599,8 @@
      "quote": "이슬람 세계와 몽골 제국의 팽창에 따른 교류 양상을 파악한다"
     },
     "to": {
-     "standard": "9역03-03",
-     "quote": "이슬람 세계와 크리스트교 세계의 충돌 및 교류의 결과를 탐구한다"
+     "standard": "9역03-02",
+     "quote": "서아시아"
     }
    },
    "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
@@ -15567,7 +15609,13 @@
     "verdict": "ok",
     "why": "이슬람 확산·교류의 직접 심화"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "recheck": {
+    "date": "2026-11-29",
+    "why": "개념 기준 재매칭(순서 규칙) 뒤 새 기준 원문으로 다시 판정 — Opus 채택 · Sonnet ok",
+    "opus": "이슬람교 확산 이해가 이슬람 세계 팽창의 바탕",
+    "sonnet": "이슬람 확산이 세계 팽창의 바탕"
+   }
   },
   {
    "from": "사회|중1~3|다양한 문화와 문화 이해 태도",
@@ -16359,7 +16407,15 @@
     "verdict": "ok",
     "why": "고조선 학습의 직접 심화"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|중1~3|고조선과 여러 나라의 형성",
+     "to": "사회|초5~6|선사 시대 사람들의 생활",
+     "basis": "제안",
+     "reason": "선사·고조선 생활이 고조선 형성 탐구의 바탕"
+    }
+   ]
   },
   {
    "from": "사회|고1|통합사회 2|인권",
@@ -16527,7 +16583,15 @@
     "verdict": "ok",
     "why": "선사 생활에서 문명 비교로 연결"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|중1~3|선사 문화와 문명의 특징",
+     "to": "사회|초5~6|고조선 사람들의 생활",
+     "basis": "제안",
+     "reason": "선사 시대 생활이 선사 문화 이해의 바탕"
+    }
+   ]
   },
   {
    "from": "사회|중1~3|지역 개발과 환경 문제",
@@ -16623,7 +16687,39 @@
     "verdict": "ok",
     "why": "시간 개념은 역사 이해의 기초"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "mergedRejected": [
+    {
+     "from": "사회|중1~3|역사|역사의 의미와 역사 학습의 목적",
+     "to": "사회|초3~4|역사의 시간 개념",
+     "relation": "prerequisite",
+     "basis": "제안",
+     "reason": "역사의 시간 개념이 역사의 의미를 아는 바탕",
+     "evidence": {
+      "from": {
+       "standard": "9역01-01",
+       "quote": "역사와 역사 탐구의 의미를 파악하고"
+      },
+      "to": {
+       "standard": "4사02-01",
+       "quote": "이를 바탕으로 역사의 시간 개념을 이해한다"
+      }
+     },
+     "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+     "review": {
+      "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+      "verdict": "doubt",
+      "why": "시간 개념은 역사 의미에 간접"
+     },
+     "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+     "rejudge": {
+      "date": "2026-11-29",
+      "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+      "verdict": "hold",
+      "why": "시간 개념은 역사 의미의 배경 수준"
+     }
+    }
+   ]
   },
   {
    "from": "사회|중1~3|문화 다양성과 문화 혼종성",
@@ -16670,30 +16766,6 @@
     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
     "verdict": "ok",
     "why": "합리적 선택에서 한계 분석으로"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고2~3|역사로 탐구하는 현대 세계|국제 규범으로 만나는 역사",
-   "to": "사회|고1|통합사회 2|세계화",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "국제 갈등·협력 사례가 국제 분쟁 원인 탐구의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "12역현04-01",
-     "quote": "국제 분쟁 및 무력 갈등의 원인과 전개 양상을 사례 중심으로 파악한다"
-    },
-    "to": {
-     "standard": "10통사2-04-03",
-     "quote": "남북 분단과 동아시아의 역사 갈등 상황을 분석하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "갈등 사례에서 분쟁 원인 심화"
    },
    "decision": "채택"
   },
@@ -16791,7 +16863,15 @@
     "verdict": "ok",
     "why": "지속가능 과제의 심화"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|중1~3|지속가능한 사회를 위한 과제",
+     "to": "사회|초5~6|지속가능한 미래",
+     "basis": "제안",
+     "reason": "지구촌 문제와 지속가능성을 역사 맥락으로 넓힘"
+    }
+   ]
   },
   {
    "from": "사회|고2~3|세계사|유럽의 신항로 개척과 재정⋅군사 국가",
@@ -16839,7 +16919,44 @@
     "verdict": "ok",
     "why": "개항기 학습에서 근대 국가로"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "mergedRejected": [
+    {
+     "from": "사회|중1~3|역사|근대 국가 수립을 위한 노력",
+     "to": "사회|초5~6|조선 후기 사회⋅문화적 변화와 근대 문물 수용으로 달라진 생활",
+     "relation": "prerequisite",
+     "basis": "제안",
+     "reason": "개항기 근대 문물 수용이 근대 국가 노력의 바탕",
+     "evidence": {
+      "from": {
+       "standard": "9역13-01",
+       "quote": "개항 이후 근대 국가를 건설하기 위한 노력을 파악한다"
+      },
+      "to": {
+       "standard": "6사05-02",
+       "quote": "조선 후기 사회⋅문화적 변화와 개항기 근대 문물 수용 과정에서 달라진 사람들의 생활을 이해한다"
+      }
+     },
+     "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+     "review": {
+      "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+      "verdict": "doubt",
+      "why": "생활 변화는 국가 수립 노력에 간접"
+     },
+     "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+     "rejudge": {
+      "date": "2026-11-29",
+      "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+      "verdict": "promote",
+      "why": "개항기 근대 문물 수용을 국가 수립으로 심화",
+      "rereview": {
+       "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+       "verdict": "doubt",
+       "why": "생활 변화와 국가 수립은 초점 다름"
+      }
+     }
+    }
+   ]
   },
   {
    "from": "사회|고2~3|한국지리 탐구|수도권 집중과 지방소멸, 국가균형발전",
@@ -17058,344 +17175,8 @@
    "decision": "채택"
   },
   {
-   "from": "사회|고2~3|세계사|서아시아, 지중해, 유럽 세계의 문화와 종교",
-   "to": "사회|중1~3|고대 서아시아⋅지중해 세계의 형성",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "서아시아·지중해 종교·문화를 더 깊이 다룸",
-   "evidence": {
-    "from": {
-     "standard": "12세사01-03",
-     "quote": "유럽 세계의 형성과 문화적 특징을 종교의 확산과 관련지어 분석한다"
-    },
-    "to": {
-     "standard": "9역02-02",
-     "quote": "서아시아⋅지중해 세계에서 등장한 여러 정치체를 비교하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "같은 지역·종교의 심화"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고2~3|세계사|동아시아, 인도 세계의 문화와 종교⋅사상",
-   "to": "사회|중1~3|고대 동아시아⋅인도 세계의 형성",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "중국·인도 종교·사상 성립이 문화 교류의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "12세사01-02",
-     "quote": "인도 세계의 형성을 문화의 상호 작용과 관련지어 이해한다"
-    },
-    "to": {
-     "standard": "9역02-03",
-     "quote": "중국과 인도의 정치적 변화와 종교⋅사상 성립의 관계를 이해하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "종교·사상과 교류의 심화"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고1|한국사 1|조선 후기의 새로운 흐름",
-   "to": "사회|중1~3|조선 후기 문화의 변화",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "조선 후기 문화 변화를 새 흐름으로 넓힘",
-   "evidence": {
-    "from": {
-     "standard": "10한사1-01-04",
-     "quote": "조선 후기에 등장한 새로운 변화 양상을 이해한다"
-    },
-    "to": {
-     "standard": "9역12-02",
-     "quote": "조선 후기 문화에서 나타난 변화를 분석한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "같은 시기 문화 변화의 확장"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고1|한국사 1|조선 사회의 성립과 발전",
-   "to": "사회|중1~3|조선의 성립",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "조선 성립과 통치 체제를 정치 운영으로 확장",
-   "evidence": {
-    "from": {
-     "standard": "10한사1-01-03",
-     "quote": "조선의 성립과 정치 운영의 변화를 파악한다"
-    },
-    "to": {
-     "standard": "9역11-01",
-     "quote": "조선 성립의 의의를 통치 체제의 특징을 통해 파악한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "조선 성립·통치의 직접 심화"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고1|한국사 1|근대 국가 수립을 위한 노력",
-   "to": "사회|중1~3|근대 국가 수립을 위한 노력",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "개항 뒤 근대 국가 수립 노력을 더 깊이 다룸",
-   "evidence": {
-    "from": {
-     "standard": "10한사1-03-02",
-     "quote": "여러 세력이 추진한 근대 국가 수립의 다양한 노력을 이해한다"
-    },
-    "to": {
-     "standard": "9역13-01",
-     "quote": "개항 이후 근대 국가를 건설하기 위한 노력을 파악한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "같은 주제의 직접 심화"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고2~3|세계사|현생 인류와 문명의 형성",
-   "to": "사회|중1~3|선사 문화와 문명의 특징",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "선사·문명 형성을 생태환경과 함께 다시 다룸",
-   "evidence": {
-    "from": {
-     "standard": "12세사01-01",
-     "quote": "현생 인류의 삶과 문명의 형성을 생태환경과의 관계 속에서 파악한다"
-    },
-    "to": {
-     "standard": "9역02-01",
-     "quote": "선사 문화 및 문명의 형성을 이해하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "선사·문명 형성의 직접 심화"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고1|한국사 1|조선 후기의 새로운 흐름",
-   "to": "사회|중1~3|조선 후기 사회 모순과 대응",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "조선 후기 사회 모순이 새 변화를 이해하는 바탕",
-   "evidence": {
-    "from": {
-     "standard": "10한사1-01-04",
-     "quote": "조선 후기에 등장한 새로운 변화 양상을 이해한다"
-    },
-    "to": {
-     "standard": "9역12-03",
-     "quote": "조선 후기 사회적 모순에 대한 여러 세력의 대응을 탐구한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "조선 후기 변화의 연속 학습"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고2~3|동아시아 역사 기행|종교와 사상을 중심으로 한 지역 간 교류",
-   "to": "사회|중1~3|고대 동아시아⋅인도 세계의 형성",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "고대 종교·사상과 교류가 동아시아 교류의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "12동역02-02",
-     "quote": "종교와 사상을 중심으로 동아시아 각 지역 간 교류 양상을 파악한다"
-    },
-    "to": {
-     "standard": "9역02-03",
-     "quote": "중국과 인도의 정치적 변화와 종교⋅사상 성립의 관계를 이해하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "고대 종교 전파·교류가 바탕"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고1|한국사 1|국제 관계와 대외 교류",
-   "to": "사회|중1~3|고려의 문화와 교류",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "고려 대외 교류 사례가 시대별 비교의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "10한사1-02-01",
-     "quote": "근대 이전 국제 관계와 대외 교류의 시대적 특징을 비교한다"
-    },
-    "to": {
-     "standard": "9역10-04",
-     "quote": "고려의 문화유산과 대외 교류의 사례를 조사하여 그 특징을 파악한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "고려 교류는 비교 대상의 한 축"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고1|한국사 1|고려의 통치 체제와 정치 변동",
-   "to": "사회|중1~3|원 간섭기 고려 사회의 변동과 개혁",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "원 간섭기 변동이 고려 지배 세력 변화의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "10한사1-01-02",
-     "quote": "고려의 통치 체제와 지배 세력의 변화를 이해한다"
-    },
-    "to": {
-     "standard": "9역10-03",
-     "quote": "원 간섭기 고려 사회에 나타난 변화를 파악하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "원 간섭기 지배층 변화와 직결"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고1|한국사 1|고려의 통치 체제와 정치 변동",
-   "to": "사회|중1~3|고려의 정치적 변동과 대외 관계",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "고려 정치 변동을 통치 체제로 더 깊이 다룸",
-   "evidence": {
-    "from": {
-     "standard": "10한사1-01-02",
-     "quote": "고려의 통치 체제와 지배 세력의 변화를 이해한다"
-    },
-    "to": {
-     "standard": "9역10-02",
-     "quote": "고려의 정치적 변동을 파악하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "고려 정치 변동의 직접 심화"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고1|한국사 1|고대 국가의 성장",
-   "to": "사회|중1~3|삼국과 가야의 성장",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "삼국·가야 성장을 고대 국가 성장으로 넓힘",
-   "evidence": {
-    "from": {
-     "standard": "10한사1-01-01",
-     "quote": "고대 국가의 형성과 성장 과정을 파악한다"
-    },
-    "to": {
-     "standard": "9역08-02",
-     "quote": "삼국과 가야의 성장 과정을 파악한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "삼국 성장의 직접 심화"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고1|한국사 1|국제 관계와 대외 교류",
-   "to": "사회|중1~3|고려의 정치적 변동과 대외 관계",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "고려의 대외 관계가 시대별 대외 교류 비교의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "10한사1-02-01",
-     "quote": "근대 이전 국제 관계와 대외 교류의 시대적 특징을 비교한다"
-    },
-    "to": {
-     "standard": "9역10-02",
-     "quote": "고려의 정치적 변동을 파악하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "고려 대외 관계가 비교 바탕"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|고1|한국사 1|고려의 통치 체제와 정치 변동",
-   "to": "사회|중1~3|고려의 성립",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "고려 성립과 체제 정비가 통치 체제 이해의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "10한사1-01-02",
-     "quote": "고려의 통치 체제와 지배 세력의 변화를 이해한다"
-    },
-    "to": {
-     "standard": "9역10-01",
-     "quote": "후삼국 통일과 체제 정비 과정을 통해 고려 성립의 역사적 의미를 탐색한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "고려 체제 정비가 직접 바탕"
-   },
-   "decision": "채택"
-  },
-  {
    "from": "사회|고1|한국사 2|민족 운동의 전개와 분화",
-   "to": "사회|중1~3|국권 피탈과 극복",
+   "to": "사회|중1~3|역사|국권 피탈과 극복",
    "relation": "prerequisite",
    "basis": "제안",
    "reason": "국권 피탈 뒤 민족 운동을 더 깊이 다룸",
@@ -17418,7 +17199,7 @@
    "decision": "채택"
   },
   {
-   "from": "사회|중1~3|조선의 성립",
+   "from": "사회|중1~3|역사|조선의 성립",
    "to": "사회|초5~6|유교 문화가 조선 시대 사람들의 생각과 생활에 미친 영향",
    "relation": "prerequisite",
    "basis": "제안",
@@ -17439,11 +17220,43 @@
     "verdict": "ok",
     "why": "유교 이념이 통치 체제의 바탕"
    },
-   "decision": "채택"
+   "decision": "채택",
+   "mergedRejected": [
+    {
+     "from": "사회|중1~3|역사|조선의 성립",
+     "to": "사회|초5~6|유교 문화가 조선 시대 사람들의 생각과 생활에 미친 영향",
+     "relation": "prerequisite",
+     "basis": "제안",
+     "reason": "조선 유교 문화가 성리학 질서 확산 이해의 바탕",
+     "evidence": {
+      "from": {
+       "standard": "9역11-01",
+       "quote": "조선 성립의 의의를 통치 체제의 특징을 통해 파악한다"
+      },
+      "to": {
+       "standard": "6사05-01",
+       "quote": "조선 시대 사람들의 생각과 생활에 유교 문화가 미친 영향을 파악한다"
+      }
+     },
+     "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+     "review": {
+      "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+      "verdict": "doubt",
+      "why": "유교 생활은 통치 체제의 일부만"
+     },
+     "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+     "rejudge": {
+      "date": "2026-11-29",
+      "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+      "verdict": "hold",
+      "why": "유교 생활은 통치 체제의 일부만"
+     }
+    }
+   ]
   },
   {
    "from": "사회|고1|한국사 1|고대 국가의 성장",
-   "to": "사회|중1~3|고조선과 여러 나라의 형성",
+   "to": "사회|중1~3|역사|고조선과 여러 나라의 형성",
    "relation": "prerequisite",
    "basis": "제안",
    "reason": "고조선과 여러 나라 형성이 고대 국가의 출발",
@@ -17466,80 +17279,8 @@
    "decision": "채택"
   },
   {
-   "from": "사회|중1~3|고조선과 여러 나라의 형성",
-   "to": "사회|초5~6|선사 시대 사람들의 생활",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "선사·고조선 생활이 고조선 형성 탐구의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "9역08-01",
-     "quote": "고조선과 여러 나라의 형성 과정 및 사회 모습을 탐구한다"
-    },
-    "to": {
-     "standard": "6사04-01",
-     "quote": "선사 시대와 고조선의 유적과 유물을 활용하여 당시 사람들의 생활을 추론한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "고조선 생활의 직접 심화"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|중1~3|선사 문화와 문명의 특징",
-   "to": "사회|초5~6|고조선 사람들의 생활",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "선사 시대 생활이 선사 문화 이해의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "9역02-01",
-     "quote": "선사 문화 및 문명의 형성을 이해하고"
-    },
-    "to": {
-     "standard": "6사04-01",
-     "quote": "선사 시대와 고조선의 유적과 유물을 활용하여 당시 사람들의 생활을 추론한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "선사 생활이 선사 문화의 바탕"
-   },
-   "decision": "채택"
-  },
-  {
-   "from": "사회|중1~3|지속가능한 사회를 위한 과제",
-   "to": "사회|초5~6|지속가능한 미래",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "지구촌 문제와 지속가능성을 역사 맥락으로 넓힘",
-   "evidence": {
-    "from": {
-     "standard": "9역13-04",
-     "quote": "지속가능한 사회를 위한 과제를 역사적 맥락에서 탐구하고"
-    },
-    "to": {
-     "standard": "6사12-02",
-     "quote": "지속가능한 미래를 위한 해결 방안을 탐색한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "ok",
-    "why": "지속가능성 과제의 직접 확장"
-   },
-   "decision": "채택"
-  },
-  {
    "from": "사회|고1|한국사 1|사상과 문화",
-   "to": "사회|중1~3|통일신라와 발해의 문화",
+   "to": "사회|중1~3|역사|통일신라와 발해의 문화",
    "relation": "prerequisite",
    "basis": "제안",
    "reason": "통일신라·발해 문화가 근대 이전 문화 탐구의 바탕",
@@ -17563,7 +17304,7 @@
   },
   {
    "from": "사회|고1|한국사 1|사상과 문화",
-   "to": "사회|중1~3|삼국과 가야의 문화",
+   "to": "사회|중1~3|역사|삼국과 가야의 문화",
    "relation": "prerequisite",
    "basis": "제안",
    "reason": "삼국·가야 문화가 근대 이전 문화 탐구의 바탕",
@@ -17584,6 +17325,672 @@
     "why": "삼국 문화가 탐구의 바탕"
    },
    "decision": "채택"
+  },
+  {
+   "from": "사회|고2~3|세계사|서아시아, 지중해, 유럽 세계의 문화와 종교",
+   "to": "사회|중1~3|역사|크리스트교와 이슬람교의 확산",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "크리스트교·이슬람교 확산을 지역 세계 형성으로 넓힘",
+   "evidence": {
+    "from": {
+     "standard": "12세사01-03",
+     "quote": "유럽 세계의 형성과 문화적 특징을 종교의 확산과 관련지어 분석한다"
+    },
+    "to": {
+     "standard": "9역03-02",
+     "quote": "지중해에서 진행된 정치적 변동 과정과 각 종교의 특징 및 영향을 파악한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "종교 확산이 지역 세계 형성의 바탕"
+   },
+   "decision": "채택"
+  },
+  {
+   "from": "사회|고2~3|세계사|청, 무굴 제국, 오스만 제국",
+   "to": "사회|중1~3|역사|동아시아⋅인도 지역 질서의 변화",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "청·무굴의 정치·사회 변화를 통치 정책으로 깊이 다룸",
+   "evidence": {
+    "from": {
+     "standard": "12세사03-01",
+     "quote": "무굴 제국"
+    },
+    "to": {
+     "standard": "9역04-02",
+     "quote": "무굴 제국의 정치⋅사회 변화를 비교한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "같은 제국의 변화를 심화"
+   },
+   "decision": "채택"
+  },
+  {
+   "from": "사회|고2~3|세계사|미국 혁명과 프랑스 혁명",
+   "to": "사회|중1~3|역사|유럽과 아메리카의 국민 국가 체제",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "시민 혁명 개념이 미국·프랑스 혁명 심화의 바탕",
+   "evidence": {
+    "from": {
+     "standard": "12세사03-02",
+     "quote": "프랑스 혁명을 시민 사회 형성과 관련지어 파악한다"
+    },
+    "to": {
+     "standard": "9역05-01",
+     "quote": "시민 혁명을 국민 국가 형성과 연결하여 파악하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "시민 혁명 학습의 직접 심화"
+   },
+   "decision": "채택"
+  },
+  {
+   "from": "사회|고2~3|역사로 탐구하는 현대 세계|경제의 세계화와 불평등의 심화",
+   "to": "사회|중1~3|역사|세계화와 지역 세계의 변화",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "세계화의 성과·과제를 경제 세계화·불평등으로 심화",
+   "evidence": {
+    "from": {
+     "standard": "12역현05-01",
+     "quote": "경제의 세계화 이후 사회⋅경제적 변화를 국가"
+    },
+    "to": {
+     "standard": "9역07-03",
+     "quote": "오늘날 세계화의 양상을 조사하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "세계화 성과·과제의 경제 심화"
+   },
+   "decision": "채택"
+  },
+  {
+   "from": "사회|고2~3|역사로 탐구하는 현대 세계|세계 대전 이후의 현대 세계",
+   "to": "사회|중1~3|역사|냉전 체제와 제3 세계의 형성",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "냉전 전개 이해가 전후 체제 형성 파악의 바탕",
+   "evidence": {
+    "from": {
+     "standard": "12역현01-01",
+     "quote": "현대 세계를 전후 체제 형성의 역사를 중심으로 파악한다"
+    },
+    "to": {
+     "standard": "9역07-01",
+     "quote": "냉전 이후 국제 질서의 변화를 분석한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "냉전은 전후 체제의 핵심 내용"
+   },
+   "decision": "채택"
+  },
+  {
+   "from": "사회|중1~3|우리나라 주요 지형의 위치와 특성, 지형 경관",
+   "to": "사회|초5~6|균형적인 국토 발전",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "산지·하천·해안 위치가 지형 특성 학습의 바탕이 된다",
+   "evidence": {
+    "from": {
+     "standard": "9사(지리)08-01",
+     "quote": "우리나라 주요 산지⋅하천⋅해안 지형의 위치와 특성을 파악하고"
+    },
+    "to": {
+     "standard": "6사01-01",
+     "quote": "해안 지형의 위치를 확인하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "선수 개념명과 지형 원문 불일치"
+   },
+   "decision": "채택 — 2026-11-29 재판정(Opus 승격 · Sonnet ok)",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "산지·하천·해안 위치를 특성으로 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "ok",
+     "why": "지형 위치·분포를 특성으로 심화"
+    }
+   }
+  },
+  {
+   "from": "사회|고2~3|국제 관계의 이해|국제 관계의 변천",
+   "to": "사회|고1|통합사회 2|세계화",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "국제 갈등·협력·행위 주체를 국제 관계로 심화",
+   "evidence": {
+    "from": {
+     "standard": "12국관01-03",
+     "quote": "국제 문제를 해결하기 위한 다양한 행위 주체의 활동을 탐색하고"
+    },
+    "to": {
+     "standard": "10통사2-04-02",
+     "quote": "세계 평화를 위한 행위 주체의 바람직한 역할을 탐색한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "세계화는 국제관계 변천사에 약함"
+   },
+   "decision": "채택 — 2026-11-29 재판정(Opus 승격 · Sonnet ok)",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "국제 갈등·협력·행위 주체를 국제관계로 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "ok",
+     "why": "갈등·협력·행위 주체가 직접 이어짐"
+    }
+   }
+  },
+  {
+   "from": "사회|고2~3|경제|합리적 선택",
+   "to": "사회|고1|통합사회 2|지속가능발전",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "합리적 선택의 의미·한계가 한계 분석의 바탕",
+   "evidence": {
+    "from": {
+     "standard": "12경제01-03",
+     "quote": "편익과 비용을 고려하여 합리적으로 선택하는 능력과 한계 분석을 이용한 의사 결정 능력을 계발한다"
+    },
+    "to": {
+     "standard": "10통사2-03-02",
+     "quote": "합리적 선택의 의미와 그 한계를 파악하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "'한계' 낱말 혼동, 합리적 선택만 연결"
+   },
+   "decision": "채택 — 2026-11-29 재판정(Opus 승격 · Sonnet ok)",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "합리적 선택의 의미·한계를 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "ok",
+     "why": "합리적 선택 의미가 직접 바탕"
+    }
+   }
+  },
+  {
+   "from": "사회|고2~3|기후변화와 지속가능한 세계|기후변화의 원인",
+   "to": "사회|고1|통합사회 2|자원 위기",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "에너지·기후변화 대응이 기후변화 원인 탐구의 바탕",
+   "evidence": {
+    "from": {
+     "standard": "12기지01-01",
+     "quote": "지구적 차원에서 나타나는 기후변화의 심각성을 사례를 통해 파악하고"
+    },
+    "to": {
+     "standard": "10통사2-05-02",
+     "quote": "지구적 차원에서 에너지 자원의 분포와 소비 실태를 파악하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "자원 위기는 원인 학습과 부분 겹침"
+   },
+   "decision": "채택 — 2026-11-29 재판정(Opus 승격 · Sonnet ok)",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "기후변화 대응을 원인·탄소중립으로 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "ok",
+     "why": "기후변화 대응 학습을 원인까지 심화"
+    }
+   }
+  },
+  {
+   "from": "사회|중1~3|다양한 법과 사회법의 필요성",
+   "to": "사회|초5~6|헌법상 인권의 내용",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "법의 의미와 역할이 다양한 법·사회법 이해의 바탕",
+   "evidence": {
+    "from": {
+     "standard": "9사(일사)05-02",
+     "quote": "우리의 일상을 규율하는 다양한 법을 탐색하고"
+    },
+    "to": {
+     "standard": "6사03-02",
+     "quote": "일상생활에서 인권이 침해되는 사례를 찾아 그 해결 방안을 탐색하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "인권 내용과 사회법은 간접 연결"
+   },
+   "decision": "채택 — 2026-11-29 재판정(Opus 승격 · Sonnet ok)",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "법의 의미·역할을 다양한 법으로 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "ok",
+     "why": "법의 의미·역할이 다양한 법의 바탕"
+    }
+   }
+  },
+  {
+   "from": "사회|중1~3|다양한 법과 사회법의 필요성",
+   "to": "사회|초5~6|인권의 의미",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "법의 의미와 역할이 다양한 법 탐색의 바탕",
+   "evidence": {
+    "from": {
+     "standard": "9사(일사)05-02",
+     "quote": "우리의 일상을 규율하는 다양한 법을 탐색하고"
+    },
+    "to": {
+     "standard": "6사03-01",
+     "quote": "일상 사례에서 법의 의미와 역할을 이해하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "인권 의미 개념과는 간접 연결"
+   },
+   "decision": "채택 — 2026-11-29 재판정(Opus 승격 · Sonnet ok)",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "법의 의미·역할을 다양한 법으로 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "ok",
+     "why": "원문의 법 의미·역할이 직접 바탕"
+    }
+   }
+  },
+  {
+   "from": "사회|중1~3|글로컬 환경 이슈 및 지속가능한 발전",
+   "to": "사회|초3~4|촌락의 환경",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "환경 이용·개발 변화를 개발·보존 이슈로 심화",
+   "evidence": {
+    "from": {
+     "standard": "9사(지리)12-02",
+     "quote": "지역 개발과 환경 보존을 둘러싼 글로컬 환경 이슈에 관심을 가지고"
+    },
+    "to": {
+     "standard": "4사10-01",
+     "quote": "환경의 이용과 개발에 따른 변화를 탐구한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "촌락 환경은 환경 이슈에 약함"
+   },
+   "decision": "채택 — 2026-11-29 재판정(Opus 승격 · Sonnet ok)",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "환경 이용·개발 변화를 개발·보존 이슈로 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "ok",
+     "why": "환경 개발 변화가 개발·보존 쟁점 바탕"
+    }
+   }
+  },
+  {
+   "from": "사회|중1~3|글로컬 환경 이슈 및 지속가능한 발전",
+   "to": "사회|초3~4|살기 좋은 환경과 삶의 질",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "환경 이용·개발 변화를 개발·보존 이슈로 심화",
+   "evidence": {
+    "from": {
+     "standard": "9사(지리)12-02",
+     "quote": "지역 개발과 환경 보존을 둘러싼 글로컬 환경 이슈에 관심을 가지고"
+    },
+    "to": {
+     "standard": "4사10-01",
+     "quote": "환경의 이용과 개발에 따른 변화를 탐구한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "삶의 질과 글로컬 이슈는 간접"
+   },
+   "decision": "채택 — 2026-11-29 재판정(Opus 승격 · Sonnet ok)",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "환경 이용·개발 변화를 개발·보존 이슈로 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "ok",
+     "why": "환경 개발 변화가 개발·보존 쟁점 바탕"
+    }
+   }
+  },
+  {
+   "from": "사회|고1|통합사회 2|세계화",
+   "to": "사회|중1~3|국제 사회의 주체와 특징",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "국제 행위 주체 이해가 세계화 탐구 바탕",
+   "evidence": {
+    "from": {
+     "standard": "10통사2-04-02",
+     "quote": "세계 평화를 위한 행위 주체의 바람직한 역할을 탐색한다"
+    },
+    "to": {
+     "standard": "9사(일사)11-01",
+     "quote": "국제 사회를 구성하는 여러 행위 주체의 활동을 조사하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "행위 주체는 세계화와 간접"
+   },
+   "decision": "채택 — 2026-11-29 재판정(Opus 승격 · Sonnet ok)",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "국제 행위 주체를 평화 역할로 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "ok",
+     "why": "행위 주체 이해가 평화 역할의 바탕"
+    }
+   }
+  },
+  {
+   "from": "사회|고1|한국사 1|고대 국가의 성장",
+   "to": "사회|중1~3|역사|통일신라와 발해의 정치",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "남북국 체제 정비가 고대 국가 성장의 후반 줄기",
+   "evidence": {
+    "from": {
+     "standard": "10한사1-01-01",
+     "quote": "고대 국가의 형성과 성장 과정을 파악한다"
+    },
+    "to": {
+     "standard": "9역09-02",
+     "quote": "통일신라와 발해의 국가 체제 정비와 변동을 분석한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "candidate": "시대 줄기 짝(손으로 고른 후보 — 같은 시대의 중1~3 ↔ 한국사·초5~6, 11-29)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "남북국 체제 정비는 성장 줄기"
+   },
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|고대 국가의 성장",
+     "to": "사회|중1~3|통일신라와 발해의 정치",
+     "basis": "제안",
+     "reason": "남북국 체제 정비가 고대 국가 성장의 후반 줄기"
+    }
+   ]
+  },
+  {
+   "from": "사회|고1|한국사 1|조선 사회의 성립과 발전",
+   "to": "사회|중1~3|역사|사림의 성장과 성리학적 질서의 확산",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "사림 성장이 조선 정치 운영 변화의 핵심 바탕",
+   "evidence": {
+    "from": {
+     "standard": "10한사1-01-03",
+     "quote": "조선의 성립과 정치 운영의 변화를 파악한다"
+    },
+    "to": {
+     "standard": "9역11-02",
+     "quote": "사림 세력의 성장이 성리학적 질서 확산에 끼친 영향을 추론한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "candidate": "시대 줄기 짝(손으로 고른 후보 — 같은 시대의 중1~3 ↔ 한국사·초5~6, 11-29)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "사림 성장은 정치 변화의 바탕"
+   },
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|조선 사회의 성립과 발전",
+     "to": "사회|중1~3|사림의 성장과 성리학적 질서의 확산",
+     "basis": "제안",
+     "reason": "사림 성장이 조선 정치 운영 변화의 핵심 바탕"
+    }
+   ]
+  },
+  {
+   "from": "사회|고1|한국사 1|조선 후기의 새로운 흐름",
+   "to": "사회|중1~3|역사|왜란과 호란 이후 체제의 재정비",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "양란 뒤 체제 재정비가 조선 후기 변화의 출발점",
+   "evidence": {
+    "from": {
+     "standard": "10한사1-01-04",
+     "quote": "조선 후기에 등장한 새로운 변화 양상을 이해한다"
+    },
+    "to": {
+     "standard": "9역12-01",
+     "quote": "왜란과 호란 이후 체제 재정비의 노력과 정치 변동의 모습을 파악한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "candidate": "시대 줄기 짝(손으로 고른 후보 — 같은 시대의 중1~3 ↔ 한국사·초5~6, 11-29)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "양란 후 재정비가 후기의 출발"
+   },
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|조선 후기의 새로운 흐름",
+     "to": "사회|중1~3|왜란과 호란 이후 체제의 재정비",
+     "basis": "제안",
+     "reason": "양란 뒤 체제 재정비가 조선 후기 변화의 출발점"
+    }
+   ]
+  },
+  {
+   "from": "사회|고1|한국사 1|국제 관계와 대외 교류",
+   "to": "사회|중1~3|역사|왜란과 호란",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "양란의 동아시아 정세를 근대 이전 국제 관계로 확장",
+   "evidence": {
+    "from": {
+     "standard": "10한사1-02-01",
+     "quote": "근대 이전 국제 관계와 대외 교류의 시대적 특징을 비교한다"
+    },
+    "to": {
+     "standard": "9역11-03",
+     "quote": "왜란과 호란의 성격을 동아시아 국제 정세 속에서 분석한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "candidate": "시대 줄기 짝(손으로 고른 후보 — 같은 시대의 중1~3 ↔ 한국사·초5~6, 11-29)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "양란은 전근대 국제 관계의 사례"
+   },
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|국제 관계와 대외 교류",
+     "to": "사회|중1~3|왜란과 호란",
+     "basis": "제안",
+     "reason": "양란의 동아시아 정세를 근대 이전 국제 관계로 확장"
+    }
+   ]
+  },
+  {
+   "from": "사회|고1|한국사 2|민주화를 위한 노력",
+   "to": "사회|중1~3|역사|민주주의의 발전",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "한국 민주화 과정을 4·19~6월 항쟁으로 심화",
+   "evidence": {
+    "from": {
+     "standard": "10한사2-02-03",
+     "quote": "4⋅19 혁명에서 6월 민주 항쟁에 이르는 민주화 과정을 탐구한다"
+    },
+    "to": {
+     "standard": "9역13-03",
+     "quote": "한국의 민주화 과정에서 나타난 성과와 과제를 탐구한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "candidate": "시대 줄기 짝(손으로 고른 후보 — 같은 시대의 중1~3 ↔ 한국사·초5~6, 11-29)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "같은 민주화 과정의 심화"
+   },
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 2|민주화를 위한 노력",
+     "to": "사회|중1~3|민주주의의 발전",
+     "basis": "제안",
+     "reason": "한국 민주화 과정을 4·19~6월 항쟁으로 심화"
+    }
+   ]
+  },
+  {
+   "from": "사회|고1|한국사 2|6월 민주 항쟁 이후 민주화 과정",
+   "to": "사회|중1~3|역사|민주주의의 발전",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "민주화 성과·과제를 6월 항쟁 이후 분야별로 심화",
+   "evidence": {
+    "from": {
+     "standard": "10한사2-03-01",
+     "quote": "6월 민주 항쟁 이후 각 분야에서 전개된 민주화의 과정을 탐구한다"
+    },
+    "to": {
+     "standard": "9역13-03",
+     "quote": "한국의 민주화 과정에서 나타난 성과와 과제를 탐구한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "candidate": "시대 줄기 짝(손으로 고른 후보 — 같은 시대의 중1~3 ↔ 한국사·초5~6, 11-29)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "민주화 성과·과제에서 이어짐"
+   },
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 2|6월 민주 항쟁 이후 민주화 과정",
+     "to": "사회|중1~3|민주주의의 발전",
+     "basis": "제안",
+     "reason": "민주화 성과·과제를 6월 항쟁 이후 분야별로 심화"
+    }
+   ]
+  },
+  {
+   "from": "사회|중1~3|역사|사림의 성장과 성리학적 질서의 확산",
+   "to": "사회|초5~6|유교 문화가 조선 시대 사람들의 생각과 생활에 미친 영향",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "조선 유교 문화 이해가 성리학 질서 확산의 바탕",
+   "evidence": {
+    "from": {
+     "standard": "9역11-02",
+     "quote": "사림 세력의 성장이 성리학적 질서 확산에 끼친 영향을 추론한다"
+    },
+    "to": {
+     "standard": "6사05-01",
+     "quote": "조선 시대 사람들의 생각과 생활에 유교 문화가 미친 영향을 파악한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "candidate": "시대 줄기 짝(손으로 고른 후보 — 같은 시대의 중1~3 ↔ 한국사·초5~6, 11-29)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "조선 유교 문화가 직접 바탕"
+   },
+   "decision": "채택",
+   "merged": [
+    {
+     "from": "사회|중1~3|사림의 성장과 성리학적 질서의 확산",
+     "to": "사회|초5~6|유교 문화가 조선 시대 사람들의 생각과 생활에 미친 영향",
+     "basis": "제안",
+     "reason": "조선 유교 문화 이해가 성리학 질서 확산의 바탕"
+    }
+   ]
   }
  ],
  "rejected": [
@@ -18385,30 +18792,6 @@
    "decision": "뺌"
   },
   {
-   "from": "사회|중1~3|우리나라 주요 지형의 위치와 특성, 지형 경관",
-   "to": "사회|초5~6|균형적인 국토 발전",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "산지·하천·해안 위치가 지형 특성 학습의 바탕이 된다",
-   "evidence": {
-    "from": {
-     "standard": "9사(지리)08-01",
-     "quote": "우리나라 주요 산지⋅하천⋅해안 지형의 위치와 특성을 파악하고"
-    },
-    "to": {
-     "standard": "6사01-01",
-     "quote": "해안 지형의 위치를 확인하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "선수 개념명과 지형 원문 불일치"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
    "from": "사회|고2~3|세계사|국민 국가 건설 운동",
    "to": "사회|고1|한국사 2|독립 국가 건설 노력",
    "relation": "prerequisite",
@@ -18430,7 +18813,13 @@
     "verdict": "doubt",
     "why": "한국 사례일 뿐 선수는 아님"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "한국 사례일 뿐 비교의 바탕은 아님"
+   }
   },
   {
    "from": "사회|고2~3|법과 사회|근로자의 권리",
@@ -18502,7 +18891,18 @@
     "verdict": "doubt",
     "why": "한국사 사상은 간접 배경"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "근대 이전 사상 교류를 동아시아로 확장",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "doubt",
+     "why": "한국사 사상은 동아시아 교류의 일부"
+    }
+   }
   },
   {
    "from": "사회|고1|한국사 2|독립 국가 건설 노력",
@@ -18526,7 +18926,13 @@
     "verdict": "doubt",
     "why": "세계사 맥락일 뿐 간접적"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "아시아사 맥락일 뿐 간접"
+   }
   },
   {
    "from": "사회|고2~3|사회문제 탐구|미디어 이용 과정에서 나타나는 문제",
@@ -18574,7 +18980,26 @@
     "verdict": "doubt",
     "why": "유교 영향은 후기 변화와 간접"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "조선 유교 문화를 후기 문화 변화로 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "doubt",
+     "why": "유교 생활 영향은 후기 변화와 간접"
+    }
+   },
+   "merged": [
+    {
+     "from": "사회|중1~3|조선 후기 문화의 변화",
+     "to": "사회|초5~6|유교 문화가 조선 시대 사람들의 생각과 생활에 미친 영향",
+     "basis": "제안",
+     "reason": "조선 유교 문화가 후기 문화 변화를 이해하는 바탕"
+    }
+   ]
   },
   {
    "from": "사회|고1|한국사 2|민족 운동의 전개와 분화",
@@ -18598,7 +19023,13 @@
     "verdict": "doubt",
     "why": "타지역 운동은 선수 아님"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "다른 지역 운동은 배경 수준"
+   }
   },
   {
    "from": "사회|고2~3|법과 사회|헌법의 기본 원리",
@@ -18694,7 +19125,13 @@
     "verdict": "doubt",
     "why": "위치 파악만으론 약한 선수"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "위치 파악만으론 약한 선수"
+   }
   },
   {
    "from": "사회|고2~3|세계사|국민 국가 건설 운동",
@@ -18718,7 +19155,13 @@
     "verdict": "doubt",
     "why": "한국 사례일 뿐 선수는 아님"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "한국 사례일 뿐 비교의 바탕은 아님"
+   }
   },
   {
    "from": "사회|고2~3|동아시아 역사 기행|동아시아 지역에서 전개된 제국주의 침략 전쟁",
@@ -18934,7 +19377,18 @@
     "verdict": "doubt",
     "why": "역사 평화 학습은 간접 배경"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "분단·동아시아 평화를 지정학으로 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "doubt",
+     "why": "역사 평화 학습은 경계 분석에 간접"
+    }
+   }
   },
   {
    "from": "사회|고2~3|법과 사회|사회보장법",
@@ -19030,7 +19484,13 @@
     "verdict": "doubt",
     "why": "위치 파악은 장소감의 약한 선수"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "B 원문은 지역 위치뿐, 행정구역 없음"
+   }
   },
   {
    "from": "사회|고2~3|정치|국가 권력의 구성 원리",
@@ -19150,7 +19610,13 @@
     "verdict": "doubt",
     "why": "독립운동은 전쟁 이해의 선수 약함"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "독립운동은 침략 전쟁 이해의 배경"
+   }
   },
   {
    "from": "사회|고2~3|국제 관계의 이해|국가 간 불평등",
@@ -19222,7 +19688,15 @@
     "verdict": "doubt",
     "why": "교류 시작보다 후대인 고려만 다룸"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "merged": [
+    {
+     "from": "사회|고2~3|동아시아 역사 기행|동아시아 지역 간 교류의 시작",
+     "to": "사회|중1~3|고려의 문화와 교류",
+     "basis": "제안",
+     "reason": "고려 문화유산·교류가 동아시아 교류 탐구의 바탕"
+    }
+   ]
   },
   {
    "from": "사회|고1|한국사 1|국권 침탈과 국권 수호 운동",
@@ -19246,7 +19720,26 @@
     "verdict": "doubt",
     "why": "B는 피탈 이후라 시기가 뒤"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "국권 피탈·민족 운동을 고교에서 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "doubt",
+     "why": "B는 피탈 이후라 시기 어긋남"
+    }
+   },
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|국권 침탈과 국권 수호 운동",
+     "to": "사회|중1~3|국권 피탈과 극복",
+     "basis": "제안",
+     "reason": "국권 피탈과 민족 운동을 더 깊이 다룸"
+    }
+   ]
   },
   {
    "from": "사회|고1|통합사회 1|산업화와 도시화",
@@ -19294,7 +19787,18 @@
     "verdict": "doubt",
     "why": "배경 지식일 뿐 직접성 약함"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "제국주의 이해 없이 A의 연관 이해 어려움",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "doubt",
+     "why": "서양 제국주의는 배경 지식 수준"
+    }
+   }
   },
   {
    "from": "사회|고2~3|동아시아 역사 기행|침략과 전쟁 및 식민 지배로 인한 생태환경 변화",
@@ -19318,7 +19822,13 @@
     "verdict": "doubt",
     "why": "식민 정책엔 생태 내용 없음"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "식민 정책에 생활·생태 내용 없음"
+   }
   },
   {
    "from": "사회|고2~3|역사로 탐구하는 현대 세계|역사 정책으로 만나는 역사",
@@ -19390,7 +19900,13 @@
     "verdict": "doubt",
     "why": "아시아사라 한국 운동과 간접"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "아시아사라 한국 운동과 간접"
+   }
   },
   {
    "from": "사회|고2~3|도시의 미래 탐구|이주에 따른 도시 인구 구성과 도시 공간의 다양화",
@@ -19486,7 +20002,18 @@
     "verdict": "doubt",
     "why": "학교 자치는 지방 자치와 간접"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "학교 자치를 지방 자치로 확장 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "doubt",
+     "why": "학교 자치는 지방 자치의 유추 수준"
+    }
+   }
   },
   {
    "from": "사회|고2~3|사회와 문화|미디어 효과 이론, 미디어 메시지의 분석과 생산",
@@ -19585,30 +20112,6 @@
    "decision": "뺌"
   },
   {
-   "from": "사회|고1|통합사회 2|세계화",
-   "to": "사회|중1~3|국제 사회의 주체와 특징",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "국제 행위 주체 이해가 세계화 탐구 바탕",
-   "evidence": {
-    "from": {
-     "standard": "10통사2-04-02",
-     "quote": "세계 평화를 위한 행위 주체의 바람직한 역할을 탐색한다"
-    },
-    "to": {
-     "standard": "9사(일사)11-01",
-     "quote": "국제 사회를 구성하는 여러 행위 주체의 활동을 조사하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "행위 주체는 세계화와 간접"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
    "from": "사회|고2~3|동아시아 역사 기행|동아시아 지역 내외 교류 양상의 다양화",
    "to": "사회|고1|한국사 1|사상과 문화",
    "relation": "prerequisite",
@@ -19630,7 +20133,13 @@
     "verdict": "doubt",
     "why": "한국사 사상은 직접 선수 약함"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "이슬람·유럽 교류 확대와 줄기 다름"
+   }
   },
   {
    "from": "사회|중1~3|지역 불균형",
@@ -19654,7 +20163,13 @@
     "verdict": "doubt",
     "why": "지도 기능뿐, 불균형 내용 없음"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "지도 기능뿐, 불균형 내용 없음"
+   }
   },
   {
    "from": "사회|고2~3|세계시민과 지리|식량 자원의 생산과 소비",
@@ -19870,7 +20385,13 @@
     "verdict": "doubt",
     "why": "일반 지구촌 문제라 직접성 약함"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "지구촌 문제 일반, 도시와 간접"
+   }
   },
   {
    "from": "사회|고1|통합사회 2|평화",
@@ -20086,7 +20607,18 @@
     "verdict": "doubt",
     "why": "중국 중심 문화권, 한국 사상엔 간접"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "동아시아 문화 형성을 사상 교류로 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "doubt",
+     "why": "수·당 문화권은 한국 사상에 간접"
+    }
+   }
   },
   {
    "from": "사회|중1~3|지역 불균형",
@@ -20110,7 +20642,13 @@
     "verdict": "doubt",
     "why": "지도 기능만 겹침, 내용은 별개"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "지도 기능만 겹치고 내용은 별개"
+   }
   },
   {
    "from": "사회|고1|한국사 2|6월 민주 항쟁 이후 민주화 과정",
@@ -20233,30 +20771,6 @@
    "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
   },
   {
-   "from": "사회|고2~3|국제 관계의 이해|국제 관계의 변천",
-   "to": "사회|고1|통합사회 2|세계화",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "국제 갈등·협력·행위 주체를 국제 관계로 심화",
-   "evidence": {
-    "from": {
-     "standard": "12국관01-03",
-     "quote": "국제 문제를 해결하기 위한 다양한 행위 주체의 활동을 탐색하고"
-    },
-    "to": {
-     "standard": "10통사2-04-02",
-     "quote": "세계 평화를 위한 행위 주체의 바람직한 역할을 탐색한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "세계화는 국제관계 변천사에 약함"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
    "from": "사회|고1|한국사 2|독립 국가 건설 노력",
    "to": "사회|중1~3|역사|근대 국가 수립을 위한 노력",
    "relation": "prerequisite",
@@ -20278,7 +20792,13 @@
     "verdict": "doubt",
     "why": "중간 국권수호·강점기 단계 건너뜀"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "중간 국권수호·강점기 단계를 건너뜀"
+   }
   },
   {
    "from": "사회|초5~6|다양한 자연환경과 인간 생활",
@@ -20302,10 +20822,16 @@
     "verdict": "doubt",
     "why": "개발 환경변화와 세계 기후는 약함"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "지역 개발 변화와 세계 기후는 다른 줄기"
+   }
   },
   {
-   "from": "사회|중1~3|역사의 의미와 역사 학습의 목적",
+   "from": "사회|중1~3|역사|역사의 의미와 역사 학습의 목적",
    "to": "사회|초3~4|지역의 역사 이해하기",
    "relation": "prerequisite",
    "basis": "제안",
@@ -20398,7 +20924,13 @@
     "verdict": "doubt",
     "why": "미래 삶 설정보다 세계화가 선수"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "미래 삶 설정은 세계화 속 역할과 간접"
+   }
   },
   {
    "from": "사회|고2~3|국제 관계의 이해|전쟁과 테러",
@@ -20590,7 +21122,13 @@
     "verdict": "doubt",
     "why": "환율은 세계화 이해에 간접적"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "국제 거래·환율은 세계화의 일부만"
+   }
   },
   {
    "from": "사회|고2~3|한국지리 탐구|산업구조의 전환과 지역 변화",
@@ -20662,7 +21200,13 @@
     "verdict": "doubt",
     "why": "교통 발달은 도시 발달의 일부 요인"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "교통 발달은 도시 발달의 한 요인"
+   }
   },
   {
    "from": "사회|고1|통합사회 1|지역사회",
@@ -20685,54 +21229,6 @@
     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
     "verdict": "doubt",
     "why": "자치 참여와 공간 변화 탐구는 간접"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
-   "from": "사회|중1~3|글로컬 환경 이슈 및 지속가능한 발전",
-   "to": "사회|초3~4|촌락의 환경",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "환경 이용·개발 변화를 개발·보존 이슈로 심화",
-   "evidence": {
-    "from": {
-     "standard": "9사(지리)12-02",
-     "quote": "지역 개발과 환경 보존을 둘러싼 글로컬 환경 이슈에 관심을 가지고"
-    },
-    "to": {
-     "standard": "4사10-01",
-     "quote": "환경의 이용과 개발에 따른 변화를 탐구한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "촌락 환경은 환경 이슈에 약함"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
-   "from": "사회|중1~3|글로컬 환경 이슈 및 지속가능한 발전",
-   "to": "사회|초3~4|살기 좋은 환경과 삶의 질",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "환경 이용·개발 변화를 개발·보존 이슈로 심화",
-   "evidence": {
-    "from": {
-     "standard": "9사(지리)12-02",
-     "quote": "지역 개발과 환경 보존을 둘러싼 글로컬 환경 이슈에 관심을 가지고"
-    },
-    "to": {
-     "standard": "4사10-01",
-     "quote": "환경의 이용과 개발에 따른 변화를 탐구한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "삶의 질과 글로컬 이슈는 간접"
    },
    "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
   },
@@ -20854,7 +21350,21 @@
     "verdict": "doubt",
     "why": "유교 생활상과 후기 모순은 간접"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "유교 생활상과 후기 모순은 간접"
+   },
+   "merged": [
+    {
+     "from": "사회|중1~3|조선 후기 사회 모순과 대응",
+     "to": "사회|초5~6|유교 문화가 조선 시대 사람들의 생각과 생활에 미친 영향",
+     "basis": "제안",
+     "reason": "조선 유교 사회 이해가 후기 모순 탐구의 바탕"
+    }
+   ]
   },
   {
    "from": "사회|고1|한국사 2|외환 위기의 극복과 사회⋅문화 변동",
@@ -20878,7 +21388,13 @@
     "verdict": "doubt",
     "why": "물가·실업은 배경지식 수준"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "물가·실업은 배경지식 수준"
+   }
   },
   {
    "from": "사회|고2~3|도시의 미래 탐구|첨단 산업 및 모빌리티의 발달과 스마트 도시",
@@ -20926,7 +21442,13 @@
     "verdict": "doubt",
     "why": "생활상은 정치·대외관계에 약함"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "생활상은 정치 변동·대외관계와 약함"
+   }
   },
   {
    "from": "사회|고2~3|세계사|동아시아, 인도 세계의 문화와 종교⋅사상",
@@ -20974,7 +21496,13 @@
     "verdict": "doubt",
     "why": "지구촌 문제 일반이라 간접"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "지구촌 문제 일반, 도시와 간접"
+   }
   },
   {
    "from": "사회|고2~3|동아시아 역사 기행|역사 기행을 통한 동아시아 역사 탐구의 이해",
@@ -20998,7 +21526,15 @@
     "verdict": "doubt",
     "why": "역사 의미는 기행 방법에 간접"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "merged": [
+    {
+     "from": "사회|고2~3|동아시아 역사 기행|역사 기행을 통한 동아시아 역사 탐구의 이해",
+     "to": "사회|중1~3|역사의 의미와 역사 학습의 목적",
+     "basis": "제안",
+     "reason": "역사 탐구의 의미가 기행 탐구 방법의 바탕"
+    }
+   ]
   },
   {
    "from": "사회|고2~3|한국지리 탐구|산업구조의 전환과 지역 변화",
@@ -21045,30 +21581,6 @@
     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
     "verdict": "doubt",
     "why": "일반 환경 실천이라 선수로 약함"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
-   "from": "사회|고2~3|경제|합리적 선택",
-   "to": "사회|고1|통합사회 2|지속가능발전",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "합리적 선택의 의미·한계가 한계 분석의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "12경제01-03",
-     "quote": "편익과 비용을 고려하여 합리적으로 선택하는 능력과 한계 분석을 이용한 의사 결정 능력을 계발한다"
-    },
-    "to": {
-     "standard": "10통사2-03-02",
-     "quote": "합리적 선택의 의미와 그 한계를 파악하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "'한계' 낱말 혼동, 합리적 선택만 연결"
    },
    "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
   },
@@ -21262,7 +21774,13 @@
     "verdict": "doubt",
     "why": "종교·사상 교류 내용이 B에 없음"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "B에 종교·사상 교류 내용 없음"
+   }
   },
   {
    "from": "사회|고2~3|세계시민과 지리|지역 변화의 역동성",
@@ -21310,7 +21828,13 @@
     "verdict": "doubt",
     "why": "위치 파악은 너무 먼 기초"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "위치 파악은 너무 먼 기초"
+   }
   },
   {
    "from": "사회|고2~3|사회문제 탐구|사회문제 탐구 방법",
@@ -21430,7 +21954,13 @@
     "verdict": "doubt",
     "why": "병렬 사례일 뿐 선수 관계 약함"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "병렬 사례일 뿐 선수 관계 약함"
+   }
   },
   {
    "from": "사회|고2~3|세계시민과 지리|식량 자원의 생산과 소비",
@@ -21454,7 +21984,13 @@
     "verdict": "doubt",
     "why": "B는 에너지·무역, 식량 내용 없음"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "에이너지·무역 중심, 식량은 없음"
+   }
   },
   {
    "from": "사회|고2~3|법과 사회|법원, 헌법재판소",
@@ -21477,30 +22013,6 @@
     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
     "verdict": "doubt",
     "why": "초등에서 바로 연결, 중간 단계 생략"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
-   "from": "사회|고2~3|기후변화와 지속가능한 세계|기후변화의 원인",
-   "to": "사회|고1|통합사회 2|자원 위기",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "에너지·기후변화 대응이 기후변화 원인 탐구의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "12기지01-01",
-     "quote": "지구적 차원에서 나타나는 기후변화의 심각성을 사례를 통해 파악하고"
-    },
-    "to": {
-     "standard": "10통사2-05-02",
-     "quote": "지구적 차원에서 에너지 자원의 분포와 소비 실태를 파악하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "자원 위기는 원인 학습과 부분 겹침"
    },
    "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
   },
@@ -21886,7 +22398,13 @@
     "verdict": "doubt",
     "why": "세계화 일반론, 농업 연결 약함"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "세계화 일반론, 농업과 간접"
+   }
   },
   {
    "from": "사회|초5~6|다양한 자연환경과 인간 생활",
@@ -21910,7 +22428,13 @@
     "verdict": "doubt",
     "why": "B 원문이 잡다해 기후 연결 약함"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "B 원문이 잡다해 기후 연결 약함"
+   }
   },
   {
    "from": "사회|고2~3|한국지리 탐구|저출생과 고령화, 외국인 이주자와 다문화",
@@ -21934,7 +22458,18 @@
     "verdict": "doubt",
     "why": "다문화는 인구 문제의 일부만"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "promote",
+    "why": "다문화 사회 현황을 다문화 가구 대응으로 심화",
+    "rereview": {
+     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+     "verdict": "doubt",
+     "why": "다문화 갈등은 인구 분석의 일부"
+    }
+   }
   },
   {
    "from": "사회|고2~3|법과 사회|민주주의, 법치주의",
@@ -21958,7 +22493,15 @@
     "verdict": "doubt",
     "why": "민주화 역사, 법치 원리와 간접적"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "merged": [
+    {
+     "from": "사회|고2~3|법과 사회|민주주의, 법치주의",
+     "to": "사회|중1~3|민주주의의 발전",
+     "basis": "제안",
+     "reason": "한국 민주화 과정이 민주주의 발전의 바탕"
+    }
+   ]
   },
   {
    "from": "사회|고1|통합사회 2|자원 위기",
@@ -22005,30 +22548,6 @@
     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
     "verdict": "doubt",
     "why": "가격 원리는 소득 요인의 일부"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
-   "from": "사회|중1~3|다양한 법과 사회법의 필요성",
-   "to": "사회|초5~6|헌법상 인권의 내용",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "법의 의미와 역할이 다양한 법·사회법 이해의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "9사(일사)05-02",
-     "quote": "우리의 일상을 규율하는 다양한 법을 탐색하고"
-    },
-    "to": {
-     "standard": "6사03-02",
-     "quote": "일상생활에서 인권이 침해되는 사례를 찾아 그 해결 방안을 탐색하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "인권 내용과 사회법은 간접 연결"
    },
    "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
   },
@@ -22105,30 +22624,6 @@
    "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
   },
   {
-   "from": "사회|중1~3|다양한 법과 사회법의 필요성",
-   "to": "사회|초5~6|인권의 의미",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "법의 의미와 역할이 다양한 법 탐색의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "9사(일사)05-02",
-     "quote": "우리의 일상을 규율하는 다양한 법을 탐색하고"
-    },
-    "to": {
-     "standard": "6사03-01",
-     "quote": "일상 사례에서 법의 의미와 역할을 이해하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "인권 의미 개념과는 간접 연결"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
    "from": "사회|고1|통합사회 2|시민혁명",
    "to": "사회|초5~6|인권 보호 활동 참여",
    "relation": "prerequisite",
@@ -22198,7 +22693,13 @@
     "verdict": "doubt",
     "why": "최근 변화와 현대사 변화는 결이 다름"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "최근 변화와 현대사 변화는 결이 다름"
+   }
   },
   {
    "from": "사회|고2~3|여행지리|여행지로 향유하는 도시",
@@ -22221,30 +22722,6 @@
     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
     "verdict": "doubt",
     "why": "지속가능 도시와 여행 관점은 약함"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
-   "from": "사회|중1~3|역사|조선의 성립",
-   "to": "사회|초5~6|유교 문화가 조선 시대 사람들의 생각과 생활에 미친 영향",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "조선 유교 문화가 성리학 질서 확산 이해의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "9역11-01",
-     "quote": "조선 성립의 의의를 통치 체제의 특징을 통해 파악한다"
-    },
-    "to": {
-     "standard": "6사05-01",
-     "quote": "조선 시대 사람들의 생각과 생활에 유교 문화가 미친 영향을 파악한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "유교 생활은 통치 체제의 일부만"
    },
    "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
   },
@@ -22318,7 +22795,13 @@
     "verdict": "doubt",
     "why": "일반 생활 변화, 민주화 연결 약함"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "일반 생활 변화, 민주화와 연결 약함"
+   }
   },
   {
    "from": "사회|중1~3|초국적 기업의 글로벌 생산체제와 입지 변화",
@@ -22342,7 +22825,13 @@
     "verdict": "doubt",
     "why": "기업 역할은 생산체제와 간접적"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "기업 역할은 글로벌 생산체제의 배경"
+   }
   },
   {
    "from": "사회|중1~3|초국적 기업의 글로벌 생산체제와 입지 변화",
@@ -22390,7 +22879,13 @@
     "verdict": "doubt",
     "why": "자료 활용 방법만 겹침"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "자료 활용 방법만 겹침"
+   }
   },
   {
    "from": "사회|고2~3|도시의 미래 탐구|지속가능성과 회복력을 높이는 도시 계획과 도시 혁신",
@@ -22489,79 +22984,7 @@
    "decision": "뺌"
   },
   {
-   "from": "사회|중1~3|조선 후기 문화의 변화",
-   "to": "사회|초5~6|유교 문화가 조선 시대 사람들의 생각과 생활에 미친 영향",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "조선 유교 문화가 후기 문화 변화를 이해하는 바탕",
-   "evidence": {
-    "from": {
-     "standard": "9역12-02",
-     "quote": "조선 후기 문화에서 나타난 변화를 분석한다"
-    },
-    "to": {
-     "standard": "6사05-01",
-     "quote": "조선 시대 사람들의 생각과 생활에 유교 문화가 미친 영향을 파악한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "유교 생활은 후기 변화와 간접적"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
-   "from": "사회|고2~3|동아시아 역사 기행|동아시아 지역 간 교류의 시작",
-   "to": "사회|중1~3|고려의 문화와 교류",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "고려 문화유산·교류가 동아시아 교류 탐구의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "12동역02-01",
-     "quote": "동아시아의 지역 간 교류를 보여주는 문화유산을 탐구한다"
-    },
-    "to": {
-     "standard": "9역10-04",
-     "quote": "고려의 문화유산과 대외 교류의 사례를 조사하여 그 특징을 파악한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "교류의 '시작'에 고려는 후대"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
-   "from": "사회|고1|한국사 1|국권 침탈과 국권 수호 운동",
-   "to": "사회|중1~3|국권 피탈과 극복",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "국권 피탈과 민족 운동을 더 깊이 다룸",
-   "evidence": {
-    "from": {
-     "standard": "10한사1-03-04",
-     "quote": "이에 맞선 국권 수호 운동의 흐름을 파악한다"
-    },
-    "to": {
-     "standard": "9역13-02",
-     "quote": "국권 피탈 이후 전개된 민족 운동을 세계사적 관점에서 이해한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "wrong",
-    "why": "A는 피탈 전, B는 피탈 후 운동"
-   },
-   "decision": "뺌"
-  },
-  {
-   "from": "사회|중1~3|역사 탐구의 절차와 방법",
+   "from": "사회|중1~3|역사|역사 탐구의 절차와 방법",
    "to": "사회|초5~6|고려 시대 사회 모습과 사람들의 생활",
    "relation": "prerequisite",
    "basis": "제안",
@@ -22582,35 +23005,17 @@
     "verdict": "doubt",
     "why": "특정 시대 추론은 간접 경험"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
-   "from": "사회|고1|한국사 1|사회⋅경제 변화와 문화 변동",
-   "to": "사회|중1~3|근대 국가 수립을 위한 노력",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "개항 뒤 근대화 노력이 사회·경제 변화의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "10한사1-03-03",
-     "quote": "개항 이후 사회⋅경제 변화를 파악하고"
-    },
-    "to": {
-     "standard": "9역13-01",
-     "quote": "개항 이후 근대 국가를 건설하기 위한 노력을 파악한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "시기는 같으나 정치와 경제·문화 차이"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "자료 추론 경험은 방법 학습의 배경"
+   }
   },
   {
    "from": "사회|고1|한국사 1|조선 사회의 성립과 발전",
-   "to": "사회|중1~3|조선 후기 사회 모순과 대응",
+   "to": "사회|중1~3|역사|조선 후기 사회 모순과 대응",
    "relation": "prerequisite",
    "basis": "제안",
    "reason": "조선 후기 모순이 정치 운영 변화 이해의 바탕",
@@ -22633,31 +23038,7 @@
    "decision": "뺌"
   },
   {
-   "from": "사회|고2~3|동아시아 역사 기행|역사 기행을 통한 동아시아 역사 탐구의 이해",
-   "to": "사회|중1~3|역사의 의미와 역사 학습의 목적",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "역사 탐구의 의미가 기행 탐구 방법의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "12동역01-01",
-     "quote": "역사 기행을 통한 탐구의 방법을 이해하고"
-    },
-    "to": {
-     "standard": "9역01-01",
-     "quote": "역사와 역사 탐구의 의미를 파악하고"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "의미·목적은 탐구 방법과 간접"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
-   "from": "사회|중1~3|고려의 문화와 교류",
+   "from": "사회|중1~3|역사|고려의 문화와 교류",
    "to": "사회|초3~4|지역의 문화",
    "relation": "prerequisite",
    "basis": "제안",
@@ -22678,82 +23059,16 @@
     "verdict": "doubt",
     "why": "일반 문화유산 개념, 간접 바탕"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "문화유산 일반 개념, 고려와 줄기 다름"
+   }
   },
   {
-   "from": "사회|중1~3|조선 후기 사회 모순과 대응",
-   "to": "사회|초5~6|유교 문화가 조선 시대 사람들의 생각과 생활에 미친 영향",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "조선 유교 사회 이해가 후기 모순 탐구의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "9역12-03",
-     "quote": "조선 후기 사회적 모순에 대한 여러 세력의 대응을 탐구한다"
-    },
-    "to": {
-     "standard": "6사05-01",
-     "quote": "조선 시대 사람들의 생각과 생활에 유교 문화가 미친 영향을 파악한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "유교 생활과 후기 모순은 거리 있음"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
-   "from": "사회|중1~3|역사의 의미와 역사 학습의 목적",
-   "to": "사회|초3~4|역사의 시간 개념",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "역사의 시간 개념이 역사의 의미를 아는 바탕",
-   "evidence": {
-    "from": {
-     "standard": "9역01-01",
-     "quote": "역사와 역사 탐구의 의미를 파악하고"
-    },
-    "to": {
-     "standard": "4사02-01",
-     "quote": "이를 바탕으로 역사의 시간 개념을 이해한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "시간 개념은 역사 의미에 간접"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
-   "from": "사회|고2~3|법과 사회|민주주의, 법치주의",
-   "to": "사회|중1~3|민주주의의 발전",
-   "relation": "prerequisite",
-   "basis": "제안",
-   "reason": "한국 민주화 과정이 민주주의 발전의 바탕",
-   "evidence": {
-    "from": {
-     "standard": "12법사02-01",
-     "quote": "민주주의와 법치주의의 발전 과정을 이해하고"
-    },
-    "to": {
-     "standard": "9역13-03",
-     "quote": "한국의 민주화 과정에서 나타난 성과와 과제를 탐구한다"
-    }
-   },
-   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
-   "review": {
-    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
-    "verdict": "doubt",
-    "why": "한국 민주화사는 법 원리에 간접"
-   },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
-  },
-  {
-   "from": "사회|중1~3|민주주의의 발전",
+   "from": "사회|중1~3|역사|민주주의의 발전",
    "to": "사회|초5~6|평화 통일을 위한 노력",
    "relation": "prerequisite",
    "basis": "제안",
@@ -22774,14 +23089,100 @@
     "verdict": "doubt",
     "why": "통일 중심, 민주화는 생활문화만"
    },
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "rejudge": {
+    "date": "2026-11-29",
+    "model": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+    "verdict": "hold",
+    "why": "생활문화 변화는 민주화 과정의 배경"
+   }
+  },
+  {
+   "from": "사회|고2~3|사회와 문화|문화 변동의 다양한 요인과 양상, 문화의 세계화",
+   "to": "사회|중1~3|역사|세계화와 지역 세계의 변화",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "세계화 양상 이해가 문화의 세계화 쟁점의 바탕",
+   "evidence": {
+    "from": {
+     "standard": "12사문03-04",
+     "quote": "문화의 세계화로 인해 나타나는 쟁점에 대해 탐구한다"
+    },
+    "to": {
+     "standard": "9역07-03",
+     "quote": "오늘날 세계화의 양상을 조사하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "역사의 세계화, 문화 변동 선수론 약함"
+   },
    "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
   },
   {
-   "from": "사회|중1~3|민주주의의 발전",
+   "from": "사회|고1|한국사 1|고려의 통치 체제와 정치 변동",
+   "to": "사회|중1~3|역사|통일신라와 발해의 정치",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "통일신라·발해 체제 변동이 고려 통치 체제로 이어짐",
+   "evidence": {
+    "from": {
+     "standard": "10한사1-01-02",
+     "quote": "고려의 통치 체제와 지배 세력의 변화를 이해한다"
+    },
+    "to": {
+     "standard": "9역09-02",
+     "quote": "통일신라와 발해의 국가 체제 정비와 변동을 분석한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "시대 순서일 뿐, 중학 고려사가 더 직접"
+   },
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|고려의 통치 체제와 정치 변동",
+     "to": "사회|중1~3|통일신라와 발해의 정치",
+     "basis": "제안",
+     "reason": "통일신라·발해 체제 변동이 고려 통치 체제로 이어짐"
+    }
+   ]
+  },
+  {
+   "from": "사회|고1|한국사 1|조선 사회의 성립과 발전",
+   "to": "사회|중1~3|역사|고려의 성립",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "고려 성립·체제 정비가 조선 성립 이해의 앞 단계",
+   "evidence": {
+    "from": {
+     "standard": "10한사1-01-03",
+     "quote": "조선의 성립과 정치 운영의 변화를 파악한다"
+    },
+    "to": {
+     "standard": "9역10-01",
+     "quote": "후삼국 통일과 체제 정비 과정을 통해 고려 성립의 역사적 의미를 탐색한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "wrong",
+    "why": "고려 건국은 조선 성립과 시기·내용 다름"
+   },
+   "decision": "뺌"
+  },
+  {
+   "from": "사회|중1~3|역사|민주주의의 발전",
    "to": "사회|초3~4|민주주의의 의미",
    "relation": "prerequisite",
    "basis": "제안",
-   "reason": "민주주의의 의미가 민주화 과정 이해의 바탕",
+   "reason": "민주주의의 의미 이해가 한국 민주화 탐구의 바탕",
    "evidence": {
     "from": {
      "standard": "9역13-03",
@@ -22796,34 +23197,374 @@
    "review": {
     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
     "verdict": "doubt",
-    "why": "학교 자치 개념은 민주화사에 간접"
+    "why": "학교 자치 수준, 민주화사 선수론 멂"
    },
-   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "merged": [
+    {
+     "from": "사회|중1~3|민주주의의 발전",
+     "to": "사회|초3~4|민주주의의 의미",
+     "basis": "제안",
+     "reason": "민주주의의 의미가 민주화 과정 이해의 바탕"
+    }
+   ]
   },
   {
-   "from": "사회|중1~3|근대 국가 수립을 위한 노력",
-   "to": "사회|초5~6|조선 후기 사회⋅문화적 변화와 근대 문물 수용으로 달라진 생활",
+   "from": "사회|중1~3|역사|민주주의의 발전",
+   "to": "사회|초3~4|민주주의의 실천",
    "relation": "prerequisite",
    "basis": "제안",
-   "reason": "개항기 근대 문물 수용이 근대 국가 노력의 바탕",
+   "reason": "민주주의 의미·실천 이해가 민주화 과정 탐구의 바탕",
    "evidence": {
     "from": {
-     "standard": "9역13-01",
-     "quote": "개항 이후 근대 국가를 건설하기 위한 노력을 파악한다"
+     "standard": "9역13-03",
+     "quote": "한국의 민주화 과정에서 나타난 성과와 과제를 탐구한다"
     },
     "to": {
-     "standard": "6사05-02",
-     "quote": "조선 후기 사회⋅문화적 변화와 개항기 근대 문물 수용 과정에서 달라진 사람들의 생활을 이해한다"
+     "standard": "4사08-01",
+     "quote": "학교 자치 사례를 통하여 민주주의의 의미를 이해하고"
     }
    },
    "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
    "review": {
     "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
     "verdict": "doubt",
-    "why": "생활 변화는 국가 수립 노력에 간접"
+    "why": "학교 속 실천은 민주화사와 간접 관계"
+   },
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "merged": [
+    {
+     "from": "사회|중1~3|민주주의의 발전",
+     "to": "사회|초3~4|민주주의의 실천",
+     "basis": "제안",
+     "reason": "민주주의 의미·실천 이해가 민주화 과정 탐구의 바탕"
+    }
+   ]
+  },
+  {
+   "from": "사회|고2~3|세계시민과 지리|세계화와 세계시민",
+   "to": "사회|중1~3|역사|세계화와 지역 세계의 변화",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "세계화 양상 이해가 스케일별 세계화의 바탕",
+   "evidence": {
+    "from": {
+     "standard": "12세지01-01",
+     "quote": "세계화의 의미를 지리적 스케일에 따라 이해하고"
+    },
+    "to": {
+     "standard": "9역07-03",
+     "quote": "오늘날 세계화의 양상을 조사하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "역사와 지리 스케일 관점, 연결 약함"
    },
    "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+  },
+  {
+   "from": "사회|고2~3|동아시아 역사 기행|동아시아 지역 내외 교류 양상의 다양화",
+   "to": "사회|중1~3|역사|동아시아⋅인도 지역 질서의 변화",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "명·청·에도 시기 질서가 이 시기 교류 확대의 배경",
+   "evidence": {
+    "from": {
+     "standard": "12동역02-04",
+     "quote": "이슬람과 유럽 세력의 참여를 통해 확대된 동아시아 교류의 모습을 탐구한다"
+    },
+    "to": {
+     "standard": "9역04-02",
+     "quote": "에도 막부"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "국내 정치 비교와 교류 확대는 초점 다름"
+   },
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음"
+  },
+  {
+   "from": "사회|고2~3|세계사|동아시아, 인도 세계의 문화와 종교⋅사상",
+   "to": "사회|중1~3|역사|동아시아⋅인도 지역 질서의 변화",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "수·당 시기 동아시아 문화가 문화 상호 작용의 바탕이다",
+   "evidence": {
+    "from": {
+     "standard": "12세사01-02",
+     "quote": "인도 세계의 형성을 문화의 상호 작용과 관련지어 이해한다"
+    },
+    "to": {
+     "standard": "9역04-02",
+     "quote": "에도 막부"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "동아시아 문화 형성과 이어짐"
+   },
+   "decision": "뺌 — 2026-11-29 개념 기준 재매칭 뒤 새 기준 원문으로 재판정(Opus 뺌): 근세 질서와 고대 문화권 형성은 시대가 다름"
+  },
+  {
+   "from": "사회|고2~3|동아시아 역사 기행|동아시아 지역 간 교류의 시작",
+   "to": "사회|중1~3|역사|고대 동아시아⋅인도 세계의 형성",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "종교·사상 성립과 교류가 동아시아 교류 시작의 바탕이다",
+   "evidence": {
+    "from": {
+     "standard": "12동역02-01",
+     "quote": "동아시아의 지역 간 교류를 보여주는 문화유산을 탐구한다"
+    },
+    "to": {
+     "standard": "9역02-03",
+     "quote": "유라시아의 상호 교류를 탐색한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "고대 교류가 직접 바탕"
+   },
+   "decision": "뺌 — 2026-11-29 개념 기준 재매칭 뒤 새 기준 원문으로 재판정(Sonnet doubt): 중국·인도 중심, 문화유산 교류와 약한 연결"
+  },
+  {
+   "from": "사회|고2~3|세계사|청, 무굴 제국, 오스만 제국",
+   "to": "사회|중1~3|역사|세계화와 지역 세계의 변화",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "명·청·무굴·오스만 비교를 통치 정책으로 심화",
+   "evidence": {
+    "from": {
+     "standard": "12세사03-01",
+     "quote": "무굴 제국"
+    },
+    "to": {
+     "standard": "9역07-03",
+     "quote": "오늘날 세계화의 양상을 조사하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "같은 제국 학습의 심화"
+   },
+   "decision": "뺌 — 2026-11-29 개념 기준 재매칭 뒤 새 기준 원문으로 재판정(Opus 뺌): 현대 세계화와 근세 제국은 시대가 다름"
+  },
+  {
+   "from": "사회|고2~3|역사로 탐구하는 현대 세계|세계 대전 이후의 현대 세계",
+   "to": "사회|중1~3|역사|전쟁 범죄에 맞선 평화 유지 노력",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "세계대전 중 평화 노력이 전후 인권·평화 바탕",
+   "evidence": {
+    "from": {
+     "standard": "12역현01-01",
+     "quote": "현대 세계를 전후 체제 형성의 역사를 중심으로 파악한다"
+    },
+    "to": {
+     "standard": "9역06-02",
+     "quote": "세계 대전 중의 전쟁 범죄를 탐구하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "전쟁 후 평화 노력으로 이어짐"
+   },
+   "decision": "뺌 — 2026-11-29 개념 기준 재매칭 뒤 새 기준 원문으로 재판정(Sonnet doubt): 전범·평화 노력은 전후 체제의 곁가지"
+  },
+  {
+   "from": "사회|고2~3|역사로 탐구하는 현대 세계|국제 규범으로 만나는 역사",
+   "to": "사회|중1~3|국제 사회의 분쟁과 시민의 역할",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "국제 분쟁 조사가 분쟁 원인·전개 탐구로 심화",
+   "evidence": {
+    "from": {
+     "standard": "12역현05-03",
+     "quote": "문화 다양성 관련 국제 규범의 형성 과정을 살펴보고"
+    },
+    "to": {
+     "standard": "9사(일사)11-02",
+     "quote": "국제 사회의 다양한 분쟁에 대해 조사하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "분쟁 조사에서 원인 탐구로 심화"
+   },
+   "decision": "뺌 — 2026-11-29 개념 기준 재매칭 뒤 새 기준 원문으로 재판정(Opus 뺌): 국제 분쟁과 문화 다양성 규범은 다른 줄기"
+  },
+  {
+   "from": "사회|고2~3|역사로 탐구하는 현대 세계|국제 규범으로 만나는 역사",
+   "to": "사회|고1|통합사회 2|세계화",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "국제 갈등·협력 사례가 국제 분쟁 원인 탐구의 바탕",
+   "evidence": {
+    "from": {
+     "standard": "12역현05-03",
+     "quote": "문화 다양성 관련 국제 규범의 형성 과정을 살펴보고"
+    },
+    "to": {
+     "standard": "10통사2-04-03",
+     "quote": "남북 분단과 동아시아의 역사 갈등 상황을 분석하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "ok",
+    "why": "갈등 사례에서 분쟁 원인 심화"
+   },
+   "decision": "뺌 — 2026-11-29 개념 기준 재매칭 뒤 새 기준 원문으로 재판정(Opus 뺌): 세계화 일반과 문화 다양성 규범의 연결이 막연함"
+  },
+  {
+   "from": "사회|고1|한국사 1|고대 국가의 성장",
+   "to": "사회|중1~3|역사|삼국 통일과 발해의 성립",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "삼국 통일·발해 성립을 고대 국가 성장 과정에서 다시 넓힘",
+   "evidence": {
+    "from": {
+     "standard": "10한사1-01-01",
+     "quote": "고대 국가의 형성과 성장 과정을 파악한다"
+    },
+    "to": {
+     "standard": "9역09-01",
+     "quote": "삼국 통일의 과정을 동아시아 국제 정세의 맥락에서 이해하고"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "candidate": "시대 줄기 짝(손으로 고른 후보 — 같은 시대의 중1~3 ↔ 한국사·초5~6, 11-29)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "통일 정세 중심, 형성·성장엔 일부"
+   },
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|고대 국가의 성장",
+     "to": "사회|중1~3|삼국 통일과 발해의 성립",
+     "basis": "제안",
+     "reason": "삼국 통일·발해 성립을 고대 국가 성장 과정에서 다시 넓힘"
+    }
+   ]
+  },
+  {
+   "from": "사회|고1|한국사 1|조선 사회의 성립과 발전",
+   "to": "사회|중1~3|역사|왜란과 호란 이후 체제의 재정비",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "양란 뒤 정치 변동을 조선 정치 운영 변화로 확장",
+   "evidence": {
+    "from": {
+     "standard": "10한사1-01-03",
+     "quote": "조선의 성립과 정치 운영의 변화를 파악한다"
+    },
+    "to": {
+     "standard": "9역12-01",
+     "quote": "왜란과 호란 이후 체제 재정비의 노력과 정치 변동의 모습을 파악한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "candidate": "시대 줄기 짝(손으로 고른 후보 — 같은 시대의 중1~3 ↔ 한국사·초5~6, 11-29)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "양란 이후는 후기 성취기준 몫"
+   },
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|조선 사회의 성립과 발전",
+     "to": "사회|중1~3|왜란과 호란 이후 체제의 재정비",
+     "basis": "제안",
+     "reason": "양란 뒤 정치 변동을 조선 정치 운영 변화로 확장"
+    }
+   ]
+  },
+  {
+   "from": "사회|고1|한국사 1|사상과 문화",
+   "to": "사회|중1~3|역사|사림의 성장과 성리학적 질서의 확산",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "성리학 확산을 근대 이전 사상·문화 탐구로 확장",
+   "evidence": {
+    "from": {
+     "standard": "10한사1-02-04",
+     "quote": "근대 이전의 사상과 문화를 국제 교류와 관련하여 탐구한다"
+    },
+    "to": {
+     "standard": "9역11-02",
+     "quote": "사림 세력의 성장이 성리학적 질서 확산에 끼친 영향을 추론한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "candidate": "시대 줄기 짝(손으로 고른 후보 — 같은 시대의 중1~3 ↔ 한국사·초5~6, 11-29)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "사림·사회 질서 중심, 교류와 약함"
+   },
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "merged": [
+    {
+     "from": "사회|고1|한국사 1|사상과 문화",
+     "to": "사회|중1~3|사림의 성장과 성리학적 질서의 확산",
+     "basis": "제안",
+     "reason": "성리학 확산을 근대 이전 사상·문화 탐구로 확장"
+    }
+   ]
+  },
+  {
+   "from": "사회|중1~3|역사|민주주의의 발전",
+   "to": "사회|초5~6|민주화와 산업화로 달라진 생활 문화",
+   "relation": "prerequisite",
+   "basis": "제안",
+   "reason": "민주화로 바뀐 생활을 민주화 성과·과제로 심화",
+   "evidence": {
+    "from": {
+     "standard": "9역13-03",
+     "quote": "한국의 민주화 과정에서 나타난 성과와 과제를 탐구한다"
+    },
+    "to": {
+     "standard": "6사07-02",
+     "quote": "민주화와 산업화로 인해 달라진 생활 문화를 사례를 들어 이해한다"
+    }
+   },
+   "proposer": "claude-opus-5-5 (claude-p 묶음 판정 · 성취기준 원문만 보고)",
+   "candidate": "시대 줄기 짝(손으로 고른 후보 — 같은 시대의 중1~3 ↔ 한국사·초5~6, 11-29)",
+   "review": {
+    "model": "claude-sonnet-5-5 (독립 반박 — 성취기준 원문 대조 · agy/Gemini 미사용)",
+    "verdict": "doubt",
+    "why": "생활 문화 중심, 정치 과정과 약함"
+   },
+   "decision": "보류 — 반박 심사 doubt(직접 선수로는 약함) · 그래프 밖, 다음 판정 때 되살릴 수 있음",
+   "merged": [
+    {
+     "from": "사회|중1~3|민주주의의 발전",
+     "to": "사회|초5~6|민주화와 산업화로 달라진 생활 문화",
+     "basis": "제안",
+     "reason": "민주화로 바뀐 생활을 민주화 성과·과제로 심화"
+    }
+   ]
   }
  ],
- "count": 895
+ "count": 893
 }
