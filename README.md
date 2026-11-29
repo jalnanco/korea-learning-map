@@ -2,6 +2,8 @@
 
 한국 초·중·고 교육과정(2022 개정, 교육부 고시 제2022-33호)의 **전 교과 성취기준 3,844개를 원문 그대로** 구조화한 공개 데이터와, AI 가 이를 찾아 읽게 하는 로컬 MCP 서버.
 
+[English](README.en.md)
+
 목표는 「살면서 무엇을 상식으로 배우는가」와 「다시 배우려면 어디서부터 하나」를 누구나 원문 근거로 답할 수 있게 하는 것이다. 지금은 바탕인 **원문층**, 고시문이 직접 밝힌 **단원·과목 간 연계**, 그리고 **전 교과 개념 지도**(초1~고2~3 개념 3,107개, 개념마다 셀프 체크)까지 있다([DESIGN.md](DESIGN.md)).
 
 ## 이렇게 묻는다
@@ -75,6 +77,49 @@ MCP 를 붙인 AI 에게 그냥 물으면, 아래 같은 원문 근거 답이 �
 - **[모두가 배우는 것 — 필수 공통 목차](docs/필수-공통.md)**: 초1~고1 모든 학생이 배우는 성취기준 1,386개를 학년군·교과·단원으로
 - **개념 지도** — [국어](docs/국어-개념-지도.md) · [수학](docs/수학-개념-지도.md) · [과학](docs/과학-개념-지도.md) · [사회](docs/사회-개념-지도.md) 외 13개 교과([전체 지도](docs/README.md) 맨 아래): 개념 3,107개와 선수관계 882개(원문 40 · 제안 385 · 구조 227 · 단원 230)를 영역별 그림과 셀프 체크로
 - **[배울 것 전체 지도](docs/README.md)**: 교과 × 학년군 3,844개, 교과별 문서로 원문·해설·학년 간 연계까지
+
+## 어떻게 만들었나
+
+원문층은 LLM 없이 정규식으로 뽑고 관문을 통과해야 다음 단계로 간다. 개념 간선 중 [제안]만 LLM 이 만들고 반박 심사 기록이 같이 남는다.
+
+```mermaid
+flowchart LR
+  subgraph SRC["원문 Source (NCIC)"]
+    HWP["고시문 HWP<br/>21개 별책"]
+    PDF["고시문 PDF<br/>쪽 번호·대조용"]
+  end
+
+  subgraph L0["원문층 Source layer — LLM 없음"]
+    EX["extract_standards.py<br/>extract_links.py"]
+    GATE{"check_v0.py<br/>문장이 PDF 에 그대로 있나<br/>코드 누락 0"}
+    STD[("standards.json 3,844<br/>units.json 824<br/>links.json 672")]
+  end
+
+  subgraph L1["개념층 Concept layer"]
+    CON["extract_concepts.py<br/>내용 체계 표 → 개념 3,107"]
+    RULE["규칙 간선<br/>[원문] [구조] [단원]"]
+    PROP["[제안] 간선<br/>Claude 제안"]
+    REV{"Gemini 반박 심사<br/>타당만 채택"}
+    CJ[("concepts.json<br/>concept_links · proposals · structure")]
+  end
+
+  HWP --> EX
+  PDF -.대조.-> GATE
+  EX --> GATE
+  GATE -- PASS --> STD
+  STD --> CON --> RULE
+  CON --> PROP --> REV
+  RULE --> REV
+  REV -- 채택·기각 기록 --> CJ
+
+  STD --> DOCS["build_docs.py → docs/*.md"]
+  CJ --> DOCS
+
+  STD --> PKG["mcp/ prepack<br/>JSON 복사 → npm"]
+  CJ --> PKG
+  PKG --> MCP["stdio MCP 서버<br/>search_topic · get_topic · prerequisites<br/>relearn_path · concept_path · common_sense<br/>learning_path · diagnose_scores · find_unit · graph_info"]
+  MCP --> AI["Claude Code · Claude Desktop<br/>다른 MCP 클라이언트"]
+```
 
 ## 들어 있는 것
 
